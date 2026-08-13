@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use OmniDiff or M3Diff, please cite our ICCV 2025 paper."
+title: M3Diff
+type: software
+authors:
+  - family-names: Liu
+    given-names: Yuan
+license: Apache-2.0
+version: 0.1.0
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Liu
+      given-names: Yuan
+    - family-names: Hou
+      given-names: Saihui
+    - family-names: Hou
+      given-names: Saijie
+    - family-names: Du
+      given-names: Jiabao
+    - family-names: Meng
+      given-names: Shibei
+    - family-names: Huang
+      given-names: Yongzhen
+  title: "OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning"
+  collection-title: "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)"
+  year: 2025
+  month: 10
+  start: 21440
+  end: 21449
+  url: "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_OmniDiff_A_Comprehensive_Benchmark_for_Fine-grained_Image_Difference_Captioning_ICCV_2025_paper.html"

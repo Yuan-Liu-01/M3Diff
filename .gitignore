@@ -1,0 +1,38 @@
+# Python build and cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.build/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments and local configuration
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Training artifacts
+data/training/*.json
+checkpoints/
+ckpts*/
+models/
+datasets/
+logs/
+output/
+outputs/
+results/
+wandb/
+*_answer/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.ipynb_checkpoints/

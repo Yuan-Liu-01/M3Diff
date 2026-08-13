@@ -1,0 +1,2 @@
+# Editable development install with training and evaluation dependencies.
+-e .[train,eval]

@@ -1,0 +1,6437 @@
+[
+  {
+    "id": "Reddit_1052",
+    "image": [
+      "IEdit/images/Reddit.com_4wfxf2_4wfxf2.jpg",
+      "IEdit/images/Reddit.com_4wfxf2_d66nm3m_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1055",
+    "image": [
+      "IEdit/images/Reddit.com_41kzk7_41kzk7.jpg",
+      "IEdit/images/Reddit.com_41kzk7_cz36s8w.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1071",
+    "image": [
+      "IEdit/images/Reddit.com_5pzbel_5pzbel.jpg",
+      "IEdit/images/Reddit.com_5pzbel_dcw1fpy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1085",
+    "image": [
+      "IEdit/images/Reddit.com_5eooy0_5eooy0.jpg",
+      "IEdit/images/Reddit.com_5eooy0_dae04k7.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1113",
+    "image": [
+      "IEdit/images/Reddit.com_4l6ikb_4l6ikb.png",
+      "IEdit/images/Reddit.com_4l6ikb_d3kqv3w_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1132",
+    "image": [
+      "IEdit/images/Reddit.com_42k6pi_42k6pi.jpg",
+      "IEdit/images/Reddit.com_42k6pi_czb4b3t.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1140",
+    "image": [
+      "IEdit/images/Reddit.com_4ks2sg_4ks2sg.jpg",
+      "IEdit/images/Reddit.com_4ks2sg_d3higwv.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1148",
+    "image": [
+      "IEdit/images/Reddit.com_5eo0lg_5eo0lg.jpg",
+      "IEdit/images/Reddit.com_5eo0lg_daduxe8.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1162",
+    "image": [
+      "IEdit/images/Reddit.com_4qlklb_4qlklb.jpg",
+      "IEdit/images/Reddit.com_4qlklb_d4u21yo.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1163",
+    "image": [
+      "IEdit/images/Reddit.com_5cmxzy_5cmxzy.jpg",
+      "IEdit/images/Reddit.com_5cmxzy_d9y1dt3.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1184",
+    "image": [
+      "IEdit/images/Reddit.com_4v4w0f_4v4w0f.jpg",
+      "IEdit/images/Reddit.com_4v4w0f_d5vj8o3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1199",
+    "image": [
+      "IEdit/images/Reddit.com_5f9q6h_5f9q6h.jpg",
+      "IEdit/images/Reddit.com_5f9q6h_daio29z.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1200",
+    "image": [
+      "IEdit/images/Reddit.com_48aa71_48aa71.jpg",
+      "IEdit/images/Reddit.com_48aa71_d0i2a7r.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1206",
+    "image": [
+      "IEdit/images/Reddit.com_5nlq8i_5nlq8i.jpg",
+      "IEdit/images/Reddit.com_5nlq8i_dccp49b.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1218",
+    "image": [
+      "IEdit/images/Reddit.com_5qrwhg_5qrwhg.jpg",
+      "IEdit/images/Reddit.com_5qrwhg_dd1n8x0.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1248",
+    "image": [
+      "IEdit/images/Reddit.com_4qm1i1_4qm1i1.jpg",
+      "IEdit/images/Reddit.com_4qm1i1_d4uv174.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1282",
+    "image": [
+      "IEdit/images/Reddit.com_5e696f_5e696f.jpg",
+      "IEdit/images/Reddit.com_5e696f_daa13th.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1285",
+    "image": [
+      "IEdit/images/Reddit.com_4frbvb_4frbvb.jpg",
+      "IEdit/images/Reddit.com_4frbvb_d2bbdny.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1320",
+    "image": [
+      "IEdit/images/Reddit.com_5aa58o_5aa58o.jpg",
+      "IEdit/images/Reddit.com_5aa58o_d9f5542.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1321",
+    "image": [
+      "IEdit/images/Reddit.com_563mfa_563mfa.jpg",
+      "IEdit/images/Reddit.com_563mfa_d8gjd0w.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1340",
+    "image": [
+      "IEdit/images/Reddit.com_46op9g_46op9g.gif",
+      "IEdit/images/Reddit.com_46op9g_SOURCE_1_16.gif"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1344",
+    "image": [
+      "IEdit/images/Reddit.com_4sgxz7_4sgxz7.jpg",
+      "IEdit/images/Reddit.com_4sgxz7_d59b4ok.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1390",
+    "image": [
+      "IEdit/images/Reddit.com_527zqk_527zqk.jpg",
+      "IEdit/images/Reddit.com_527zqk_d7i2pj0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1408",
+    "image": [
+      "IEdit/images/Reddit.com_5mjh3k_5mjh3k.jpg",
+      "IEdit/images/Reddit.com_5mjh3k_dc42i2b.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1409",
+    "image": [
+      "IEdit/images/Reddit.com_5qc6xh_5qc6xh.jpg",
+      "IEdit/images/Reddit.com_5qc6xh_dcy3qw5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1436",
+    "image": [
+      "IEdit/images/Reddit.com_5z6zpy_5z6zpy.jpg",
+      "IEdit/images/Reddit.com_5z6zpy_devs9gg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1439",
+    "image": [
+      "IEdit/images/Reddit.com_4kfwll_4kfwll.jpg",
+      "IEdit/images/Reddit.com_4kfwll_d3fac1k.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1444",
+    "image": [
+      "IEdit/images/Reddit.com_5qc6xh_5qc6xh.jpg",
+      "IEdit/images/Reddit.com_5qc6xh_dcy3qw5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1472",
+    "image": [
+      "IEdit/images/Reddit.com_5bbaza_5bbaza.jpg",
+      "IEdit/images/Reddit.com_5bbaza_d9n4gbl_1_3.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1473",
+    "image": [
+      "IEdit/images/Reddit.com_4rsier_4rsier.jpg",
+      "IEdit/images/Reddit.com_4rsier_d544yvs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1479",
+    "image": [
+      "IEdit/images/Reddit.com_52kvaa_52kvaa.jpg",
+      "IEdit/images/Reddit.com_52kvaa_d7l1tpw.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1505",
+    "image": [
+      "IEdit/images/Reddit.com_46zbvx_46zbvx.jpg",
+      "IEdit/images/Reddit.com_46zbvx_d0915ph.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1518",
+    "image": [
+      "IEdit/images/Reddit.com_42fxk2_42fxk2.jpg",
+      "IEdit/images/Reddit.com_42fxk2_czagsai.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1552",
+    "image": [
+      "IEdit/images/Reddit.com_3y17yk_3y17yk.jpg",
+      "IEdit/images/Reddit.com_3y17yk_cy9rsok.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1563",
+    "image": [
+      "IEdit/images/Reddit.com_4u4v0f_4u4v0f.jpg",
+      "IEdit/images/Reddit.com_4u4v0f_d5mw5a1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1572",
+    "image": [
+      "IEdit/images/Reddit.com_5l5191_5l5191.jpg",
+      "IEdit/images/Reddit.com_5l5191_dbtpepd_2_0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1587",
+    "image": [
+      "IEdit/images/Reddit.com_4gxikn_4gxikn.jpg",
+      "IEdit/images/Reddit.com_4gxikn_d2lmk2q.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1594",
+    "image": [
+      "IEdit/images/Reddit.com_5i7tc1_5i7tc1.jpg",
+      "IEdit/images/Reddit.com_5i7tc1_db62w6j.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1607",
+    "image": [
+      "IEdit/images/Reddit.com_56shoa_56shoa.jpg",
+      "IEdit/images/Reddit.com_56shoa_d8lytc5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1635",
+    "image": [
+      "IEdit/images/Reddit.com_5ewrc9_5ewrc9.jpg",
+      "IEdit/images/Reddit.com_5ewrc9_dafqzwt.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1691",
+    "image": [
+      "IEdit/images/Reddit.com_5l5191_5l5191.jpg",
+      "IEdit/images/Reddit.com_5l5191_dbtpepd_2_0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1697",
+    "image": [
+      "IEdit/images/Reddit.com_5n7xgp_5n7xgp.jpg",
+      "IEdit/images/Reddit.com_5n7xgp_dc9dfez.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_170",
+    "image": [
+      "IEdit/images/Reddit.com_52na2w_52na2w.jpg",
+      "IEdit/images/Reddit.com_52na2w_d7lsy41.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1701",
+    "image": [
+      "IEdit/images/Reddit.com_4x7xs5_4x7xs5.jpg",
+      "IEdit/images/Reddit.com_4x7xs5_d6d7knu.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1755",
+    "image": [
+      "IEdit/images/Reddit.com_4llz8m_4llz8m.jpg",
+      "IEdit/images/Reddit.com_4llz8m_d3od8st.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1770",
+    "image": [
+      "IEdit/images/Reddit.com_5tvepw_5tvepw.jpg",
+      "IEdit/images/Reddit.com_5tvepw_ddplyqb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1792",
+    "image": [
+      "IEdit/images/Reddit.com_51dive_51dive.jpg",
+      "IEdit/images/Reddit.com_51dive_d7b6pz3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1816",
+    "image": [
+      "IEdit/images/Reddit.com_4fqa4a_4fqa4a.jpg",
+      "IEdit/images/Reddit.com_4fqa4a_d2b2kym.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1825",
+    "image": [
+      "IEdit/images/Reddit.com_5qbj55_5qbj55.jpg",
+      "IEdit/images/Reddit.com_5qbj55_dcxvjge.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1828",
+    "image": [
+      "IEdit/images/Reddit.com_5vkdeg_5vkdeg.jpg",
+      "IEdit/images/Reddit.com_5vkdeg_de32zw6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1831",
+    "image": [
+      "IEdit/images/Reddit.com_3ydezb_3ydezb.jpg",
+      "IEdit/images/Reddit.com_3ydezb_cycwss5.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1841",
+    "image": [
+      "IEdit/images/Reddit.com_5qzlf1_5qzlf1.jpg",
+      "IEdit/images/Reddit.com_5qzlf1_dd3c5mu.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1862",
+    "image": [
+      "IEdit/images/Reddit.com_3x5naa_3x5naa.jpg",
+      "IEdit/images/Reddit.com_3x5naa_cy1x6on.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1866",
+    "image": [
+      "IEdit/images/Reddit.com_4x86au_4x86au.jpg",
+      "IEdit/images/Reddit.com_4x86au_d6d8sgy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1878",
+    "image": [
+      "IEdit/images/Reddit.com_5n6bp5_5n6bp5.jpg",
+      "IEdit/images/Reddit.com_5n6bp5_dc90u5e.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1889",
+    "image": [
+      "IEdit/images/Reddit.com_4bkry4_4bkry4.jpg",
+      "IEdit/images/Reddit.com_4bkry4_d1a3zz8.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1891",
+    "image": [
+      "IEdit/images/Reddit.com_4lsohi_4lsohi.jpg",
+      "IEdit/images/Reddit.com_4lsohi_d3pwhi9.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1905",
+    "image": [
+      "IEdit/images/Reddit.com_5xy8c3_5xy8c3.jpg",
+      "IEdit/images/Reddit.com_5xy8c3_delsqnn_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_1970",
+    "image": [
+      "IEdit/images/Reddit.com_4z9stv_4z9stv.jpg",
+      "IEdit/images/Reddit.com_4z9stv_d6u28dh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2021",
+    "image": [
+      "IEdit/images/Reddit.com_5jw3g7_5jw3g7.jpg",
+      "IEdit/images/Reddit.com_5jw3g7_dbjfub8_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2054",
+    "image": [
+      "IEdit/images/Reddit.com_51qbyt_51qbyt.jpg",
+      "IEdit/images/Reddit.com_51qbyt_d7dzkvi.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2079",
+    "image": [
+      "IEdit/images/Reddit.com_5kan8x_5kan8x.png",
+      "IEdit/images/Reddit.com_5kan8x_dbmlsj3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2102",
+    "image": [
+      "IEdit/images/Reddit.com_4wtfda_4wtfda.jpg",
+      "IEdit/images/Reddit.com_4wtfda_d69subc.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2185",
+    "image": [
+      "IEdit/images/Reddit.com_5whhdf_5whhdf.jpg",
+      "IEdit/images/Reddit.com_5whhdf_dea9ejr_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2190",
+    "image": [
+      "IEdit/images/Reddit.com_5i7tc1_5i7tc1.jpg",
+      "IEdit/images/Reddit.com_5i7tc1_db63l69_1_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2205",
+    "image": [
+      "IEdit/images/Reddit.com_5xkg2w_5xkg2w.jpg",
+      "IEdit/images/Reddit.com_5xkg2w_deirteg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2207",
+    "image": [
+      "IEdit/images/Reddit.com_46dcnu_46dcnu.jpg",
+      "IEdit/images/Reddit.com_46dcnu_d04faau.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2225",
+    "image": [
+      "IEdit/images/Reddit.com_4gry2i_4gry2i.jpg",
+      "IEdit/images/Reddit.com_4gry2i_d2k8zsd.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2232",
+    "image": [
+      "IEdit/images/Reddit.com_46xxb2_46xxb2.jpg",
+      "IEdit/images/Reddit.com_46xxb2_d08qdjb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2235",
+    "image": [
+      "IEdit/images/Reddit.com_3xuxve_3xuxve.jpg",
+      "IEdit/images/Reddit.com_3xuxve_cy81g4c_1_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2278",
+    "image": [
+      "IEdit/images/Reddit.com_5jndxt_5jndxt.jpg",
+      "IEdit/images/Reddit.com_5jndxt_dbhk05g.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2287",
+    "image": [
+      "IEdit/images/Reddit.com_4u4v0f_4u4v0f.jpg",
+      "IEdit/images/Reddit.com_4u4v0f_d5mw5a1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2320",
+    "image": [
+      "IEdit/images/Reddit.com_5xr1ap_5xr1ap.jpg",
+      "IEdit/images/Reddit.com_5xr1ap_dekhbzg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2330",
+    "image": [
+      "IEdit/images/Reddit.com_4uo7ir_4uo7ir.jpg",
+      "IEdit/images/Reddit.com_4uo7ir_d5rckxb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2388",
+    "image": [
+      "IEdit/images/Reddit.com_58obri_58obri.png",
+      "IEdit/images/Reddit.com_58obri_d923oz3_1_1.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2485",
+    "image": [
+      "IEdit/images/Reddit.com_5wli8x_5wli8x.jpg",
+      "IEdit/images/Reddit.com_5wli8x_deb18rm.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2491",
+    "image": [
+      "IEdit/images/Reddit.com_56s87o_56s87o.jpg",
+      "IEdit/images/Reddit.com_56s87o_d8lwp1p.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2526",
+    "image": [
+      "IEdit/images/Reddit.com_5i9al2_5i9al2.jpg",
+      "IEdit/images/Reddit.com_5i9al2_db6f3hm.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2527",
+    "image": [
+      "IEdit/images/Reddit.com_4bvzc3_4bvzc3.jpg",
+      "IEdit/images/Reddit.com_4bvzc3_d1d36g7.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2533",
+    "image": [
+      "IEdit/images/Reddit.com_4z0j4g_4z0j4g.jpg",
+      "IEdit/images/Reddit.com_4z0j4g_d6rv705.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2544",
+    "image": [
+      "IEdit/images/Reddit.com_56vyo1_56vyo1.jpg",
+      "IEdit/images/Reddit.com_56vyo1_d8mv86h_1_3.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_261",
+    "image": [
+      "IEdit/images/Reddit.com_5kocen_5kocen.jpg",
+      "IEdit/images/Reddit.com_5kocen_dbpvq78.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2627",
+    "image": [
+      "IEdit/images/Reddit.com_5bq8wc_5bq8wc.jpg",
+      "IEdit/images/Reddit.com_5bq8wc_d9qj2bw.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2636",
+    "image": [
+      "IEdit/images/Reddit.com_5gxu4w_5gxu4w.jpg",
+      "IEdit/images/Reddit.com_5gxu4w_davxhyf_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2641",
+    "image": [
+      "IEdit/images/Reddit.com_5vl08o_5vl08o.jpg",
+      "IEdit/images/Reddit.com_5vl08o_de3eg4v.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2671",
+    "image": [
+      "IEdit/images/Reddit.com_5hj20h_5hj20h.jpg",
+      "IEdit/images/Reddit.com_5hj20h_db0lqsn.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2755",
+    "image": [
+      "IEdit/images/Reddit.com_5cemoo_5cemoo.jpg",
+      "IEdit/images/Reddit.com_5cemoo_d9vv9go.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2811",
+    "image": [
+      "IEdit/images/Reddit.com_4xf8z3_4xf8z3.jpg",
+      "IEdit/images/Reddit.com_4xf8z3_d6ez4md.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2822",
+    "image": [
+      "IEdit/images/Reddit.com_4lvp4j_4lvp4j.jpg",
+      "IEdit/images/Reddit.com_4lvp4j_d3qp86u.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_283",
+    "image": [
+      "IEdit/images/Reddit.com_5mrrdf_5mrrdf.jpg",
+      "IEdit/images/Reddit.com_5mrrdf_dc5wy54.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2849",
+    "image": [
+      "IEdit/images/Reddit.com_51s266_51s266.jpg",
+      "IEdit/images/Reddit.com_51s266_d7ecpw6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2894",
+    "image": [
+      "IEdit/images/Reddit.com_5i6xmj_5i6xmj.png",
+      "IEdit/images/Reddit.com_5i6xmj_db5v1gw.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2915",
+    "image": [
+      "IEdit/images/Reddit.com_5h7uf9_5h7uf9.jpg",
+      "IEdit/images/Reddit.com_5h7uf9_day25ea.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2962",
+    "image": [
+      "IEdit/images/Reddit.com_3yi6np_3yi6np.png",
+      "IEdit/images/Reddit.com_3yi6np_cydpq9q.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_2967",
+    "image": [
+      "IEdit/images/Reddit.com_4k92s3_4k92s3.jpg",
+      "IEdit/images/Reddit.com_4k92s3_d3d4tex.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3007",
+    "image": [
+      "IEdit/images/Reddit.com_5i7tc1_5i7tc1.jpg",
+      "IEdit/images/Reddit.com_5i7tc1_db63l69_1_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3029",
+    "image": [
+      "IEdit/images/Reddit.com_5bjmtl_5bjmtl.jpg",
+      "IEdit/images/Reddit.com_5bjmtl_d9p0fbh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3044",
+    "image": [
+      "IEdit/images/Reddit.com_41n3qc_41n3qc.jpg",
+      "IEdit/images/Reddit.com_41n3qc_cz3p7ne.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3059",
+    "image": [
+      "IEdit/images/Reddit.com_5y25o4_5y25o4.jpg",
+      "IEdit/images/Reddit.com_5y25o4_demkz4w_1_1.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3075",
+    "image": [
+      "IEdit/images/Reddit.com_4pg99b_4pg99b.jpg",
+      "IEdit/images/Reddit.com_4pg99b_d4ko88x_2.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3080",
+    "image": [
+      "IEdit/images/Reddit.com_4wm0av_4wm0av.jpg",
+      "IEdit/images/Reddit.com_4wm0av_d682t33.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_311",
+    "image": [
+      "IEdit/images/Reddit.com_5vc8jf_5vc8jf.jpg",
+      "IEdit/images/Reddit.com_5vc8jf_de0vpgm.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3139",
+    "image": [
+      "IEdit/images/Reddit.com_4xlv2g_4xlv2g.jpg",
+      "IEdit/images/Reddit.com_4xlv2g_d6i1mmg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3141",
+    "image": [
+      "IEdit/images/Reddit.com_4312zn_4312zn.jpg",
+      "IEdit/images/Reddit.com_4312zn_czerepe.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3145",
+    "image": [
+      "IEdit/images/Reddit.com_3xw4ag_3xw4ag.jpg",
+      "IEdit/images/Reddit.com_3xw4ag_cy8jsh0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_315",
+    "image": [
+      "IEdit/images/Reddit.com_5l5ez6_5l5ez6.jpg",
+      "IEdit/images/Reddit.com_5l5ez6_dbt27tl_2_0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3162",
+    "image": [
+      "IEdit/images/Reddit.com_5k5t9v_5k5t9v.jpg",
+      "IEdit/images/Reddit.com_5k5t9v_dbm9z9i.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_317",
+    "image": [
+      "IEdit/images/Reddit.com_5eaww5_5eaww5.jpg",
+      "IEdit/images/Reddit.com_5eaww5_daaypv3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3199",
+    "image": [
+      "IEdit/images/Reddit.com_58vve3_58vve3.jpg",
+      "IEdit/images/Reddit.com_58vve3_d93tirt.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3205",
+    "image": [
+      "IEdit/images/Reddit.com_5umeu7_5umeu7.jpg",
+      "IEdit/images/Reddit.com_5umeu7_ddv577f.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3301",
+    "image": [
+      "IEdit/images/Reddit.com_5eo0lg_5eo0lg.jpg",
+      "IEdit/images/Reddit.com_5eo0lg_daduxe8.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3352",
+    "image": [
+      "IEdit/images/Reddit.com_4pqm9p_4pqm9p.jpg",
+      "IEdit/images/Reddit.com_4pqm9p_d4n4yln.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3356",
+    "image": [
+      "IEdit/images/Reddit.com_5nlts1_5nlts1.jpg",
+      "IEdit/images/Reddit.com_5nlts1_dccistj.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3379",
+    "image": [
+      "IEdit/images/Reddit.com_46amlo_46amlo.jpg",
+      "IEdit/images/Reddit.com_46amlo_d03lt30.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3395",
+    "image": [
+      "IEdit/images/Reddit.com_4bvzc3_4bvzc3.jpg",
+      "IEdit/images/Reddit.com_4bvzc3_d1cxgxe_4.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3446",
+    "image": [
+      "IEdit/images/Reddit.com_5pzprz_5pzprz.jpg",
+      "IEdit/images/Reddit.com_5pzprz_dcv5vhe.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3499",
+    "image": [
+      "IEdit/images/Reddit.com_5qicl8_5qicl8.jpg",
+      "IEdit/images/Reddit.com_5qicl8_dczqzs2.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3501",
+    "image": [
+      "IEdit/images/Reddit.com_5beb2o_5beb2o.jpg",
+      "IEdit/images/Reddit.com_5beb2o_d9nvl84.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3529",
+    "image": [
+      "IEdit/images/Reddit.com_5kpdqk_5kpdqk.png",
+      "IEdit/images/Reddit.com_5kpdqk_dbpmakg.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_353",
+    "image": [
+      "IEdit/images/Reddit.com_4b8fxs_4b8fxs.jpg",
+      "IEdit/images/Reddit.com_4b8fxs_d16wscy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3585",
+    "image": [
+      "IEdit/images/Reddit.com_4u4v0f_4u4v0f.jpg",
+      "IEdit/images/Reddit.com_4u4v0f_d5mul71_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_359",
+    "image": [
+      "IEdit/images/Reddit.com_4wj076_4wj076.jpg",
+      "IEdit/images/Reddit.com_4wj076_d67e3up.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3590",
+    "image": [
+      "IEdit/images/Reddit.com_5gxjxk_5gxjxk.jpg",
+      "IEdit/images/Reddit.com_5gxjxk_davvhpg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3606",
+    "image": [
+      "IEdit/images/Reddit.com_5uayct_5uayct.jpg",
+      "IEdit/images/Reddit.com_5uayct_ddso52f.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3607",
+    "image": [
+      "IEdit/images/Reddit.com_4rgrbg_4rgrbg.jpg",
+      "IEdit/images/Reddit.com_4rgrbg_d511on0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3612",
+    "image": [
+      "IEdit/images/Reddit.com_53ojt1_53ojt1.jpg",
+      "IEdit/images/Reddit.com_53ojt1_d7v12c7.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3618",
+    "image": [
+      "IEdit/images/Reddit.com_5cjiny_5cjiny.jpg",
+      "IEdit/images/Reddit.com_5cjiny_d9x0sl9.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3629",
+    "image": [
+      "IEdit/images/Reddit.com_4gn3za_4gn3za.jpg",
+      "IEdit/images/Reddit.com_4gn3za_d2j433q.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_366",
+    "image": [
+      "IEdit/images/Reddit.com_5vty1e_5vty1e.jpg",
+      "IEdit/images/Reddit.com_5vty1e_de4xxug.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3690",
+    "image": [
+      "IEdit/images/Reddit.com_4q5ww1_4q5ww1.jpg",
+      "IEdit/images/Reddit.com_4q5ww1_d4qgmwk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3705",
+    "image": [
+      "IEdit/images/Reddit.com_597rsu_597rsu.jpg",
+      "IEdit/images/Reddit.com_597rsu_d96b2p0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3706",
+    "image": [
+      "IEdit/images/Reddit.com_5etsq4_5etsq4.jpg",
+      "IEdit/images/Reddit.com_5etsq4_daf30rz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3716",
+    "image": [
+      "IEdit/images/Reddit.com_47frmr_47frmr.jpg",
+      "IEdit/images/Reddit.com_47frmr_d0d0d40_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3780",
+    "image": [
+      "IEdit/images/Reddit.com_5y4u46_5y4u46.jpg",
+      "IEdit/images/Reddit.com_5y4u46_den6m6f.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3786",
+    "image": [
+      "IEdit/images/Reddit.com_5pl0h0_5pl0h0.jpg",
+      "IEdit/images/Reddit.com_5pl0h0_dcrz2tg_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3789",
+    "image": [
+      "IEdit/images/Reddit.com_4r7vwz_4r7vwz.jpg",
+      "IEdit/images/Reddit.com_4r7vwz_d4z641x.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3794",
+    "image": [
+      "IEdit/images/Reddit.com_3xaasd_3xaasd.jpg",
+      "IEdit/images/Reddit.com_3xaasd_cy362mh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3809",
+    "image": [
+      "IEdit/images/Reddit.com_4kqjkl_4kqjkl.jpg",
+      "IEdit/images/Reddit.com_4kqjkl_d3gyk6i.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_384",
+    "image": [
+      "IEdit/images/Reddit.com_5v6d2z_5v6d2z.jpg",
+      "IEdit/images/Reddit.com_5v6d2z_ddzkekr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3847",
+    "image": [
+      "IEdit/images/Reddit.com_4c43k9_4c43k9.jpg",
+      "IEdit/images/Reddit.com_4c43k9_d1ev9f0_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3868",
+    "image": [
+      "IEdit/images/Reddit.com_4gzb31_4gzb31.jpg",
+      "IEdit/images/Reddit.com_4gzb31_d2m5av3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3893",
+    "image": [
+      "IEdit/images/Reddit.com_5i6x0u_5i6x0u.jpg",
+      "IEdit/images/Reddit.com_5i6x0u_db5xqfz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3913",
+    "image": [
+      "IEdit/images/Reddit.com_5b41gw_5b41gw.jpg",
+      "IEdit/images/Reddit.com_5b41gw_d9lmh6p_1_8.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3917",
+    "image": [
+      "IEdit/images/Reddit.com_5ey1wb_5ey1wb.jpg",
+      "IEdit/images/Reddit.com_5ey1wb_dag4y27_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3926",
+    "image": [
+      "IEdit/images/Reddit.com_563otp_563otp.jpg",
+      "IEdit/images/Reddit.com_563otp_d8g1x29.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3981",
+    "image": [
+      "IEdit/images/Reddit.com_4u8euw_4u8euw.jpg",
+      "IEdit/images/Reddit.com_4u8euw_d5nn573.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_3989",
+    "image": [
+      "IEdit/images/Reddit.com_5a4dik_5a4dik.jpg",
+      "IEdit/images/Reddit.com_5a4dik_d9dny7c_1_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4000",
+    "image": [
+      "IEdit/images/Reddit.com_3xaasd_3xaasd.jpg",
+      "IEdit/images/Reddit.com_3xaasd_cy362mh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4016",
+    "image": [
+      "IEdit/images/Reddit.com_5h1gvb_5h1gvb.jpg",
+      "IEdit/images/Reddit.com_5h1gvb_dayf17w.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4019",
+    "image": [
+      "IEdit/images/Reddit.com_5a4qew_5a4qew.jpg",
+      "IEdit/images/Reddit.com_5a4qew_d9drjby.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4026",
+    "image": [
+      "IEdit/images/Reddit.com_429hd4_429hd4.jpg",
+      "IEdit/images/Reddit.com_429hd4_cz8omj6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4027",
+    "image": [
+      "IEdit/images/Reddit.com_5h1z3u_5h1z3u.jpg",
+      "IEdit/images/Reddit.com_5h1z3u_dawyycj.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4093",
+    "image": [
+      "IEdit/images/Reddit.com_565wrk_565wrk.jpg",
+      "IEdit/images/Reddit.com_565wrk_d8gt749.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4173",
+    "image": [
+      "IEdit/images/Reddit.com_563otp_563otp.jpg",
+      "IEdit/images/Reddit.com_563otp_d8g1x29_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4195",
+    "image": [
+      "IEdit/images/Reddit.com_5mpzns_5mpzns.jpg",
+      "IEdit/images/Reddit.com_5mpzns_dc5gz3s.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4221",
+    "image": [
+      "IEdit/images/Reddit.com_5c48g0_5c48g0.jpg",
+      "IEdit/images/Reddit.com_5c48g0_d9ti4gw.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_424",
+    "image": [
+      "IEdit/images/Reddit.com_3xoia8_3xoia8.jpg",
+      "IEdit/images/Reddit.com_3xoia8_cy6f7wp.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4259",
+    "image": [
+      "IEdit/images/Reddit.com_5v3yg9_5v3yg9.jpg",
+      "IEdit/images/Reddit.com_5v3yg9_ddz2rs5_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4281",
+    "image": [
+      "IEdit/images/Reddit.com_5qsd6m_5qsd6m.jpg",
+      "IEdit/images/Reddit.com_5qsd6m_dd1qimk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4291",
+    "image": [
+      "IEdit/images/Reddit.com_5x7w8h_5x7w8h.jpg",
+      "IEdit/images/Reddit.com_5x7w8h_defzhgy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4323",
+    "image": [
+      "IEdit/images/Reddit.com_4cqimb_4cqimb.jpg",
+      "IEdit/images/Reddit.com_4cqimb_d1kjjz1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4378",
+    "image": [
+      "IEdit/images/Reddit.com_4bvzc3_4bvzc3.jpg",
+      "IEdit/images/Reddit.com_4bvzc3_d1d36g7.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4398",
+    "image": [
+      "IEdit/images/Reddit.com_51tirs_51tirs.jpg",
+      "IEdit/images/Reddit.com_51tirs_d7eq1hr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4433",
+    "image": [
+      "IEdit/images/Reddit.com_4vedaw_4vedaw.jpg",
+      "IEdit/images/Reddit.com_4vedaw_d5xo2ab.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4451",
+    "image": [
+      "IEdit/images/Reddit.com_4g3lk8_4g3lk8.jpg",
+      "IEdit/images/Reddit.com_4g3lk8_d2ennj1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4452",
+    "image": [
+      "IEdit/images/Reddit.com_4yyuke_4yyuke.jpg",
+      "IEdit/images/Reddit.com_4yyuke_d6ririw.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4490",
+    "image": [
+      "IEdit/images/Reddit.com_5vm7j5_5vm7j5.jpg",
+      "IEdit/images/Reddit.com_5vm7j5_de36jq6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4508",
+    "image": [
+      "IEdit/images/Reddit.com_5mufd9_5mufd9.jpg",
+      "IEdit/images/Reddit.com_5mufd9_dc6g8ux.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4521",
+    "image": [
+      "IEdit/images/Reddit.com_59znx5_59znx5.jpg",
+      "IEdit/images/Reddit.com_59znx5_d9d073x.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4522",
+    "image": [
+      "IEdit/images/Reddit.com_58wumh_58wumh.jpg",
+      "IEdit/images/Reddit.com_58wumh_d93wh83.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4535",
+    "image": [
+      "IEdit/images/Reddit.com_5z5ld5_5z5ld5.jpg",
+      "IEdit/images/Reddit.com_5z5ld5_devjl32.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4536",
+    "image": [
+      "IEdit/images/Reddit.com_5uvxih_5uvxih.jpg",
+      "IEdit/images/Reddit.com_5uvxih_ddxa2eh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4552",
+    "image": [
+      "IEdit/images/Reddit.com_56ut9p_56ut9p.jpg",
+      "IEdit/images/Reddit.com_56ut9p_d8milkg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4561",
+    "image": [
+      "IEdit/images/Reddit.com_5c65i7_5c65i7.jpg",
+      "IEdit/images/Reddit.com_5c65i7_d9tz1yy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4570",
+    "image": [
+      "IEdit/images/Reddit.com_5tz4k9_5tz4k9.jpg",
+      "IEdit/images/Reddit.com_5tz4k9_ddq59cz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4627",
+    "image": [
+      "IEdit/images/Reddit.com_5y57va_5y57va.jpg",
+      "IEdit/images/Reddit.com_5y57va_denjzvs_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4646",
+    "image": [
+      "IEdit/images/Reddit.com_5pxilm_5pxilm.jpg",
+      "IEdit/images/Reddit.com_5pxilm_dcv7h3p_1_1.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_465",
+    "image": [
+      "IEdit/images/Reddit.com_56y4xv_56y4xv.jpg",
+      "IEdit/images/Reddit.com_56y4xv_d8nbgmg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4657",
+    "image": [
+      "IEdit/images/Reddit.com_3xt1os_3xt1os.jpg",
+      "IEdit/images/Reddit.com_3xt1os_cy7kf35.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_467",
+    "image": [
+      "IEdit/images/Reddit.com_4fqa4a_4fqa4a.jpg",
+      "IEdit/images/Reddit.com_4fqa4a_d2b2kym.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_469",
+    "image": [
+      "IEdit/images/Reddit.com_4tx3f0_4tx3f0.jpg",
+      "IEdit/images/Reddit.com_4tx3f0_d5kyin3_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4711",
+    "image": [
+      "IEdit/images/Reddit.com_5kjrkc_5kjrkc.jpg",
+      "IEdit/images/Reddit.com_5kjrkc_dboo3kz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4719",
+    "image": [
+      "IEdit/images/Reddit.com_5cjiny_5cjiny.jpg",
+      "IEdit/images/Reddit.com_5cjiny_d9x0sl9.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4736",
+    "image": [
+      "IEdit/images/Reddit.com_3xz2x7_3xz2x7.jpg",
+      "IEdit/images/Reddit.com_3xz2x7_cy95hde.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4754",
+    "image": [
+      "IEdit/images/Reddit.com_4lvp4j_4lvp4j.jpg",
+      "IEdit/images/Reddit.com_4lvp4j_d3qp86u_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_477",
+    "image": [
+      "IEdit/images/Reddit.com_4sbefv_4sbefv.jpg",
+      "IEdit/images/Reddit.com_4sbefv_d57yb5s.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4772",
+    "image": [
+      "IEdit/images/Reddit.com_41q2f5_41q2f5.jpg",
+      "IEdit/images/Reddit.com_41q2f5_cz4cclh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4787",
+    "image": [
+      "IEdit/images/Reddit.com_5x7w8h_5x7w8h.jpg",
+      "IEdit/images/Reddit.com_5x7w8h_defzhgy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4816",
+    "image": [
+      "IEdit/images/Reddit.com_56y4xv_56y4xv.jpg",
+      "IEdit/images/Reddit.com_56y4xv_d8nbgmg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4819",
+    "image": [
+      "IEdit/images/Reddit.com_41qeed_41qeed.jpg",
+      "IEdit/images/Reddit.com_41qeed_cz4g0ck.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4837",
+    "image": [
+      "IEdit/images/Reddit.com_56ut9p_56ut9p.jpg",
+      "IEdit/images/Reddit.com_56ut9p_d8milkg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4841",
+    "image": [
+      "IEdit/images/Reddit.com_41kzk7_41kzk7.jpg",
+      "IEdit/images/Reddit.com_41kzk7_cz36s8w.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4842",
+    "image": [
+      "IEdit/images/Reddit.com_5mm9cg_5mm9cg.jpg",
+      "IEdit/images/Reddit.com_5mm9cg_dc4mp7h.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4849",
+    "image": [
+      "IEdit/images/Reddit.com_4xf8z3_4xf8z3.jpg",
+      "IEdit/images/Reddit.com_4xf8z3_d6ez4md.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4862",
+    "image": [
+      "IEdit/images/Reddit.com_56we5s_56we5s.jpg",
+      "IEdit/images/Reddit.com_56we5s_d8nde2m.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4881",
+    "image": [
+      "IEdit/images/Reddit.com_58x0os_58x0os.jpg",
+      "IEdit/images/Reddit.com_58x0os_d93zqx3.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_489",
+    "image": [
+      "IEdit/images/Reddit.com_56xsxz_56xsxz.jpg",
+      "IEdit/images/Reddit.com_56xsxz_d8n9fuz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4893",
+    "image": [
+      "IEdit/images/Reddit.com_5i3lbb_5i3lbb.jpg",
+      "IEdit/images/Reddit.com_5i3lbb_db5218z_2.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4903",
+    "image": [
+      "IEdit/images/Reddit.com_3xu985_3xu985.jpg",
+      "IEdit/images/Reddit.com_3xu985_cy7un4h.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_4928",
+    "image": [
+      "IEdit/images/Reddit.com_5cqa9m_5cqa9m.jpg",
+      "IEdit/images/Reddit.com_5cqa9m_d9yirtb.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5005",
+    "image": [
+      "IEdit/images/Reddit.com_5ucvc9_5ucvc9.jpg",
+      "IEdit/images/Reddit.com_5ucvc9_ddt48kp.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5024",
+    "image": [
+      "IEdit/images/Reddit.com_5242wa_5242wa.jpg",
+      "IEdit/images/Reddit.com_5242wa_d7h4u7d.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5030",
+    "image": [
+      "IEdit/images/Reddit.com_4pyg2x_4pyg2x.jpg",
+      "IEdit/images/Reddit.com_4pyg2x_d4ovjiq.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5063",
+    "image": [
+      "IEdit/images/Reddit.com_5vop12_5vop12.jpg",
+      "IEdit/images/Reddit.com_5vop12_de3p0c5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5074",
+    "image": [
+      "IEdit/images/Reddit.com_5fgogu_5fgogu.jpg",
+      "IEdit/images/Reddit.com_5fgogu_dak4ir8_1_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5104",
+    "image": [
+      "IEdit/images/Reddit.com_5wciqi_5wciqi.jpg",
+      "IEdit/images/Reddit.com_5wciqi_de94wjq.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5109",
+    "image": [
+      "IEdit/images/Reddit.com_560q2f_560q2f.jpg",
+      "IEdit/images/Reddit.com_560q2f_d8fg18v.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5110",
+    "image": [
+      "IEdit/images/Reddit.com_52kvaa_52kvaa.jpg",
+      "IEdit/images/Reddit.com_52kvaa_d7l8459.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5111",
+    "image": [
+      "IEdit/images/Reddit.com_3ydesk_3ydesk.jpg",
+      "IEdit/images/Reddit.com_3ydesk_cyck79x.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5114",
+    "image": [
+      "IEdit/images/Reddit.com_4870hl_4870hl.jpg",
+      "IEdit/images/Reddit.com_4870hl_d0hf66u.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5123",
+    "image": [
+      "IEdit/images/Reddit.com_5eooy0_5eooy0.jpg",
+      "IEdit/images/Reddit.com_5eooy0_dae04k7.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5130",
+    "image": [
+      "IEdit/images/Reddit.com_5nfpup_5nfpup.jpg",
+      "IEdit/images/Reddit.com_5nfpup_dcb6d1o_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5137",
+    "image": [
+      "IEdit/images/Reddit.com_4tmzb5_4tmzb5.png",
+      "IEdit/images/Reddit.com_4tmzb5_d5ik65z.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5143",
+    "image": [
+      "IEdit/images/Reddit.com_5eamv5_5eamv5.jpg",
+      "IEdit/images/Reddit.com_5eamv5_daaxucl.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5231",
+    "image": [
+      "IEdit/images/Reddit.com_4v8yot_4v8yot.jpg",
+      "IEdit/images/Reddit.com_4v8yot_d5whk0j.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5232",
+    "image": [
+      "IEdit/images/Reddit.com_59ksv4_59ksv4.jpg",
+      "IEdit/images/Reddit.com_59ksv4_d99a0ag.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5249",
+    "image": [
+      "IEdit/images/Reddit.com_47it8a_47it8a.jpg",
+      "IEdit/images/Reddit.com_47it8a_d0d836a.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5258",
+    "image": [
+      "IEdit/images/Reddit.com_5v3o3x_5v3o3x.jpg",
+      "IEdit/images/Reddit.com_5v3o3x_ddz1aw8.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_526",
+    "image": [
+      "IEdit/images/Reddit.com_43e4i9_43e4i9.jpg",
+      "IEdit/images/Reddit.com_43e4i9_czhkhgc.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5286",
+    "image": [
+      "IEdit/images/Reddit.com_5u1txh_5u1txh.jpg",
+      "IEdit/images/Reddit.com_5u1txh_ddqpri1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5306",
+    "image": [
+      "IEdit/images/Reddit.com_52er0n_52er0n.jpg",
+      "IEdit/images/Reddit.com_52er0n_d7k1kub.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_532",
+    "image": [
+      "IEdit/images/Reddit.com_4368qw_4368qw.png",
+      "IEdit/images/Reddit.com_4368qw_czfwlq7.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5387",
+    "image": [
+      "IEdit/images/Reddit.com_5htqkm_5htqkm.JPG",
+      "IEdit/images/Reddit.com_5htqkm_db2xr06.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_539",
+    "image": [
+      "IEdit/images/Reddit.com_43e4i9_43e4i9.jpg",
+      "IEdit/images/Reddit.com_43e4i9_czhkhgc.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5464",
+    "image": [
+      "IEdit/images/Reddit.com_53vmir_53vmir.jpg",
+      "IEdit/images/Reddit.com_53vmir_d7wnm87.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5476",
+    "image": [
+      "IEdit/images/Reddit.com_3yp5aa_3yp5aa.jpg",
+      "IEdit/images/Reddit.com_3yp5aa_cyfdbrb_1_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5484",
+    "image": [
+      "IEdit/images/Reddit.com_3xtuln_3xtuln.jpg",
+      "IEdit/images/Reddit.com_3xtuln_cy7zbgf.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5496",
+    "image": [
+      "IEdit/images/Reddit.com_5umeu7_5umeu7.jpg",
+      "IEdit/images/Reddit.com_5umeu7_ddv577f.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5503",
+    "image": [
+      "IEdit/images/Reddit.com_5ex92a_5ex92a.jpg",
+      "IEdit/images/Reddit.com_5ex92a_dafur4d_1_3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5506",
+    "image": [
+      "IEdit/images/Reddit.com_5uaf7e_5uaf7e.jpg",
+      "IEdit/images/Reddit.com_5uaf7e_ddsusb4_1_4.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_553",
+    "image": [
+      "IEdit/images/Reddit.com_5uhbsf_5uhbsf.jpg",
+      "IEdit/images/Reddit.com_5uhbsf_ddu0f6w.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5531",
+    "image": [
+      "IEdit/images/Reddit.com_5c48g0_5c48g0.jpg",
+      "IEdit/images/Reddit.com_5c48g0_d9ti4gw.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_555",
+    "image": [
+      "IEdit/images/Reddit.com_4zsy3f_4zsy3f.jpg",
+      "IEdit/images/Reddit.com_4zsy3f_d6ytqgl.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5555",
+    "image": [
+      "IEdit/images/Reddit.com_5e696f_5e696f.jpg",
+      "IEdit/images/Reddit.com_5e696f_daa13th.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_560",
+    "image": [
+      "IEdit/images/Reddit.com_5vm7j5_5vm7j5.jpg",
+      "IEdit/images/Reddit.com_5vm7j5_de36jq6_1_1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5603",
+    "image": [
+      "IEdit/images/Reddit.com_52nfhb_52nfhb.jpg",
+      "IEdit/images/Reddit.com_52nfhb_d7lp1d4.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5619",
+    "image": [
+      "IEdit/images/Reddit.com_5067pr_5067pr.jpg",
+      "IEdit/images/Reddit.com_5067pr_d71jglp.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_563",
+    "image": [
+      "IEdit/images/Reddit.com_5a4dik_5a4dik.jpg",
+      "IEdit/images/Reddit.com_5a4dik_d9dnscy_1_1.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5640",
+    "image": [
+      "IEdit/images/Reddit.com_560q2f_560q2f.jpg",
+      "IEdit/images/Reddit.com_560q2f_d8fg18v_1_3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_5669",
+    "image": [
+      "IEdit/images/Reddit.com_4z3rjd_4z3rjd.jpg",
+      "IEdit/images/Reddit.com_4z3rjd_d6sop6u.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_619",
+    "image": [
+      "IEdit/images/Reddit.com_58vve3_58vve3.jpg",
+      "IEdit/images/Reddit.com_58vve3_d93tunv.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_638",
+    "image": [
+      "IEdit/images/Reddit.com_4gzb31_4gzb31.jpg",
+      "IEdit/images/Reddit.com_4gzb31_d2m5av3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_649",
+    "image": [
+      "IEdit/images/Reddit.com_41qeed_41qeed.jpg",
+      "IEdit/images/Reddit.com_41qeed_cz4jm1a.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_690",
+    "image": [
+      "IEdit/images/Reddit.com_4zrz4z_4zrz4z.jpg",
+      "IEdit/images/Reddit.com_4zrz4z_d6ybbxy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_714",
+    "image": [
+      "IEdit/images/Reddit.com_47563z_47563z.jpg",
+      "IEdit/images/Reddit.com_47563z_d0abnli_2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_745",
+    "image": [
+      "IEdit/images/Reddit.com_5f7ql8_5f7ql8.jpg",
+      "IEdit/images/Reddit.com_5f7ql8_dail4ma.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_763",
+    "image": [
+      "IEdit/images/Reddit.com_5wb6y0_5wb6y0.jpg",
+      "IEdit/images/Reddit.com_5wb6y0_de8u5ep.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_778",
+    "image": [
+      "IEdit/images/Reddit.com_54bh90_54bh90.jpg",
+      "IEdit/images/Reddit.com_54bh90_d80hu8h.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_801",
+    "image": [
+      "IEdit/images/Reddit.com_4spxz0_4spxz0.png",
+      "IEdit/images/Reddit.com_4spxz0_d5bldhl.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_803",
+    "image": [
+      "IEdit/images/Reddit.com_545kb7_545kb7.jpg",
+      "IEdit/images/Reddit.com_545kb7_d7z3m6v.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_820",
+    "image": [
+      "IEdit/images/Reddit.com_4pqkyo_4pqkyo.jpg",
+      "IEdit/images/Reddit.com_4pqkyo_d4n3oqb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_823",
+    "image": [
+      "IEdit/images/Reddit.com_5eixwn_5eixwn.jpg",
+      "IEdit/images/Reddit.com_5eixwn_dacuksg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_824",
+    "image": [
+      "IEdit/images/Reddit.com_5u1txh_5u1txh.jpg",
+      "IEdit/images/Reddit.com_5u1txh_ddqowka.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_830",
+    "image": [
+      "IEdit/images/Reddit.com_56shoa_56shoa.jpg",
+      "IEdit/images/Reddit.com_56shoa_d8lytc5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_84",
+    "image": [
+      "IEdit/images/Reddit.com_4rzt6l_4rzt6l.jpg",
+      "IEdit/images/Reddit.com_4rzt6l_d55jgsj.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_859",
+    "image": [
+      "IEdit/images/Reddit.com_4q8w8q_4q8w8q.jpg",
+      "IEdit/images/Reddit.com_4q8w8q_d4r2lzb_2.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_861",
+    "image": [
+      "IEdit/images/Reddit.com_5v6mu7_5v6mu7.png",
+      "IEdit/images/Reddit.com_5v6mu7_ddzm6m8.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_862",
+    "image": [
+      "IEdit/images/Reddit.com_52otp0_52otp0.jpg",
+      "IEdit/images/Reddit.com_52otp0_d7m0w6s.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_883",
+    "image": [
+      "IEdit/images/Reddit.com_545sc1_545sc1.jpg",
+      "IEdit/images/Reddit.com_545sc1_d7ziar5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_885",
+    "image": [
+      "IEdit/images/Reddit.com_4wnec0_4wnec0.jpg",
+      "IEdit/images/Reddit.com_4wnec0_d68dwis.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_886",
+    "image": [
+      "IEdit/images/Reddit.com_46z2fs_46z2fs.jpg",
+      "IEdit/images/Reddit.com_46z2fs_d08xc3x.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_948",
+    "image": [
+      "IEdit/images/Reddit.com_594kou_594kou.jpg",
+      "IEdit/images/Reddit.com_594kou_d95lsmt.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_951",
+    "image": [
+      "IEdit/images/Reddit.com_4owycq_4owycq.jpg",
+      "IEdit/images/Reddit.com_4owycq_d4ga6vo.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_963",
+    "image": [
+      "IEdit/images/Reddit.com_54zcwb_54zcwb.jpg",
+      "IEdit/images/Reddit.com_54zcwb_d8749go.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_977",
+    "image": [
+      "IEdit/images/Reddit.com_41kol4_41kol4.jpg",
+      "IEdit/images/Reddit.com_41kol4_cz32o8v.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Reddit_978",
+    "image": [
+      "IEdit/images/Reddit.com_5uaf7e_5uaf7e.jpg",
+      "IEdit/images/Reddit.com_5uaf7e_ddsusb4_1_6.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1004",
+    "image": [
+      "IEdit/images/Zhopped.com_7FHMt_7FHMt.jpg",
+      "IEdit/images/Zhopped.com_7FHMt_v4Nn5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1026",
+    "image": [
+      "IEdit/images/Zhopped.com_kbb6d_kbb6d.jpg",
+      "IEdit/images/Zhopped.com_kbb6d_rgjKn.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1037",
+    "image": [
+      "IEdit/images/Zhopped.com_sgGMj_sgGMj.jpg",
+      "IEdit/images/Zhopped.com_sgGMj_nThtz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1047",
+    "image": [
+      "IEdit/images/Zhopped.com_htT3J_htT3J.jpg",
+      "IEdit/images/Zhopped.com_htT3J_qsYFn.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1053",
+    "image": [
+      "IEdit/images/Zhopped.com_8RkJ3_8RkJ3.jpg",
+      "IEdit/images/Zhopped.com_8RkJ3_fZwhC.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1071",
+    "image": [
+      "IEdit/images/Zhopped.com_d2Fpx_d2Fpx.jpg",
+      "IEdit/images/Zhopped.com_d2Fpx_grF3l.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1095",
+    "image": [
+      "IEdit/images/Zhopped.com_dYHGc_dYHGc.jpg",
+      "IEdit/images/Zhopped.com_dYHGc_s7gZk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1125",
+    "image": [
+      "IEdit/images/Zhopped.com_dDpm3_dDpm3.jpg",
+      "IEdit/images/Zhopped.com_dDpm3_kYzXC.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1133",
+    "image": [
+      "IEdit/images/Zhopped.com_7QSfy_7QSfy.jpg",
+      "IEdit/images/Zhopped.com_7QSfy_l0qLG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1143",
+    "image": [
+      "IEdit/images/Zhopped.com_dYzgs_dYzgs.jpg",
+      "IEdit/images/Zhopped.com_dYzgs_vhxdV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1154",
+    "image": [
+      "IEdit/images/Zhopped.com_bJkY6_bJkY6.jpg",
+      "IEdit/images/Zhopped.com_bJkY6_3Jyzd.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1170",
+    "image": [
+      "IEdit/images/Zhopped.com_9vtGY_9vtGY.jpg",
+      "IEdit/images/Zhopped.com_9vtGY_hwYQs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1175",
+    "image": [
+      "IEdit/images/Zhopped.com_lGMrj_lGMrj.jpg",
+      "IEdit/images/Zhopped.com_lGMrj_9LbLB.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1180",
+    "image": [
+      "IEdit/images/Zhopped.com_gSw6s_gSw6s.jpg",
+      "IEdit/images/Zhopped.com_gSw6s_kx6TL.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1199",
+    "image": [
+      "IEdit/images/Zhopped.com_p6KBk_p6KBk.jpg",
+      "IEdit/images/Zhopped.com_p6KBk_3WNmg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1200",
+    "image": [
+      "IEdit/images/Zhopped.com_Z2yYy_Z2yYy.jpg",
+      "IEdit/images/Zhopped.com_Z2yYy_5Vnbn.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1208",
+    "image": [
+      "IEdit/images/Zhopped.com_vHgdt_vHgdt.jpg",
+      "IEdit/images/Zhopped.com_vHgdt_gPVdW.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1213",
+    "image": [
+      "IEdit/images/Zhopped.com_pqjvb_pqjvb.jpg",
+      "IEdit/images/Zhopped.com_pqjvb_dXkNm.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1223",
+    "image": [
+      "IEdit/images/Zhopped.com_bjQMQ_bjQMQ.jpg",
+      "IEdit/images/Zhopped.com_bjQMQ_3PfJW.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_124",
+    "image": [
+      "IEdit/images/Zhopped.com_vY7mF_vY7mF.jpg",
+      "IEdit/images/Zhopped.com_vY7mF_x1Tr1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1245",
+    "image": [
+      "IEdit/images/Zhopped.com_qfRgV_qfRgV.jpg",
+      "IEdit/images/Zhopped.com_qfRgV_cynk1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1247",
+    "image": [
+      "IEdit/images/Zhopped.com_v8qTB_v8qTB.jpg",
+      "IEdit/images/Zhopped.com_v8qTB_8thkz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1255",
+    "image": [
+      "IEdit/images/Zhopped.com_jXgH5_jXgH5.jpg",
+      "IEdit/images/Zhopped.com_jXgH5_rK4fx.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1257",
+    "image": [
+      "IEdit/images/Zhopped.com_8H1xq_8H1xq.jpg",
+      "IEdit/images/Zhopped.com_8H1xq_nMmln.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1261",
+    "image": [
+      "IEdit/images/Zhopped.com_fNfLw_fNfLw.jpg",
+      "IEdit/images/Zhopped.com_fNfLw_rYqBJ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1275",
+    "image": [
+      "IEdit/images/Zhopped.com_8kYQL_8kYQL.jpg",
+      "IEdit/images/Zhopped.com_8kYQL_ZfCzs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1291",
+    "image": [
+      "IEdit/images/Zhopped.com_v74w9_v74w9.jpg",
+      "IEdit/images/Zhopped.com_v74w9_7YJDZ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1306",
+    "image": [
+      "IEdit/images/Zhopped.com_xdXxv_xdXxv.jpg",
+      "IEdit/images/Zhopped.com_xdXxv_jQDjM.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1320",
+    "image": [
+      "IEdit/images/Zhopped.com_3BJmP_3BJmP.jpg",
+      "IEdit/images/Zhopped.com_3BJmP_44FK5.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1337",
+    "image": [
+      "IEdit/images/Zhopped.com_9xz07_9xz07.jpg",
+      "IEdit/images/Zhopped.com_9xz07_v0JJK.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1344",
+    "image": [
+      "IEdit/images/Zhopped.com_bjQMQ_bjQMQ.jpg",
+      "IEdit/images/Zhopped.com_bjQMQ_98rjv.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1403",
+    "image": [
+      "IEdit/images/Zhopped.com_5Cn1t_5Cn1t.jpg",
+      "IEdit/images/Zhopped.com_5Cn1t_dC9nl.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1415",
+    "image": [
+      "IEdit/images/Zhopped.com_2VWdL_2VWdL.jpg",
+      "IEdit/images/Zhopped.com_2VWdL_n5SsP.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1435",
+    "image": [
+      "IEdit/images/Zhopped.com_kWw94_kWw94.jpg",
+      "IEdit/images/Zhopped.com_kWw94_5ByZC.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1440",
+    "image": [
+      "IEdit/images/Zhopped.com_9lfWV_9lfWV.jpg",
+      "IEdit/images/Zhopped.com_9lfWV_gn6rN.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1441",
+    "image": [
+      "IEdit/images/Zhopped.com_5RdMs_5RdMs.jpg",
+      "IEdit/images/Zhopped.com_5RdMs_wNKzK.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1443",
+    "image": [
+      "IEdit/images/Zhopped.com_wF8PC_wF8PC.jpg",
+      "IEdit/images/Zhopped.com_wF8PC_mpMgg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1451",
+    "image": [
+      "IEdit/images/Zhopped.com_61n69_61n69.jpg",
+      "IEdit/images/Zhopped.com_61n69_gb1Kh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1455",
+    "image": [
+      "IEdit/images/Zhopped.com_nMFBS_nMFBS.jpg",
+      "IEdit/images/Zhopped.com_nMFBS_rq1qs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1459",
+    "image": [
+      "IEdit/images/Zhopped.com_3Dj4Y_3Dj4Y.jpg",
+      "IEdit/images/Zhopped.com_3Dj4Y_px3Ns.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1461",
+    "image": [
+      "IEdit/images/Zhopped.com_9sh14_9sh14.jpg",
+      "IEdit/images/Zhopped.com_9sh14_bTgCS.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1464",
+    "image": [
+      "IEdit/images/Zhopped.com_5Cn1t_5Cn1t.jpg",
+      "IEdit/images/Zhopped.com_5Cn1t_ZXyB4.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1487",
+    "image": [
+      "IEdit/images/Zhopped.com_qZlYk_qZlYk.jpg",
+      "IEdit/images/Zhopped.com_qZlYk_vML4s.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1491",
+    "image": [
+      "IEdit/images/Zhopped.com_p6FFy_p6FFy.jpg",
+      "IEdit/images/Zhopped.com_p6FFy_58JdV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1569",
+    "image": [
+      "IEdit/images/Zhopped.com_fQmws_fQmws.jpg",
+      "IEdit/images/Zhopped.com_fQmws_jtYjL.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1582",
+    "image": [
+      "IEdit/images/Zhopped.com_vl4Zt_vl4Zt.jpg",
+      "IEdit/images/Zhopped.com_vl4Zt_lQt7z.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1590",
+    "image": [
+      "IEdit/images/Zhopped.com_fsX8L_fsX8L.jpg",
+      "IEdit/images/Zhopped.com_fsX8L_35Mt9.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1592",
+    "image": [
+      "IEdit/images/Zhopped.com_4p4rP_4p4rP.jpg",
+      "IEdit/images/Zhopped.com_4p4rP_jdQ6h.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1609",
+    "image": [
+      "IEdit/images/Zhopped.com_57lm4_57lm4.jpg",
+      "IEdit/images/Zhopped.com_57lm4_2VPkB.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1627",
+    "image": [
+      "IEdit/images/Zhopped.com_dhVJl_dhVJl.jpg",
+      "IEdit/images/Zhopped.com_dhVJl_ZDjW4.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1632",
+    "image": [
+      "IEdit/images/Zhopped.com_4pPkV_4pPkV.jpg",
+      "IEdit/images/Zhopped.com_4pPkV_w9xk2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1635",
+    "image": [
+      "IEdit/images/Zhopped.com_3jKFH_3jKFH.jpg",
+      "IEdit/images/Zhopped.com_3jKFH_6cWCs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1650",
+    "image": [
+      "IEdit/images/Zhopped.com_dLltq_dLltq.jpg",
+      "IEdit/images/Zhopped.com_dLltq_6tmB1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_166",
+    "image": [
+      "IEdit/images/Zhopped.com_kWw94_kWw94.jpg",
+      "IEdit/images/Zhopped.com_kWw94_8g8YV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1663",
+    "image": [
+      "IEdit/images/Zhopped.com_cpg0v_cpg0v.jpg",
+      "IEdit/images/Zhopped.com_cpg0v_7ygJT.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1674",
+    "image": [
+      "IEdit/images/Zhopped.com_7jz8R_7jz8R.jpg",
+      "IEdit/images/Zhopped.com_7jz8R_q4wL6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1691",
+    "image": [
+      "IEdit/images/Zhopped.com_4Y7C1_4Y7C1.jpg",
+      "IEdit/images/Zhopped.com_4Y7C1_33sSh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1694",
+    "image": [
+      "IEdit/images/Zhopped.com_nK0j9_nK0j9.jpg",
+      "IEdit/images/Zhopped.com_nK0j9_8TcFG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1706",
+    "image": [
+      "IEdit/images/Zhopped.com_7hX9V_7hX9V.jpg",
+      "IEdit/images/Zhopped.com_7hX9V_vZ5xk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1710",
+    "image": [
+      "IEdit/images/Zhopped.com_bzrC6_bzrC6.jpg",
+      "IEdit/images/Zhopped.com_bzrC6_gbppk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1741",
+    "image": [
+      "IEdit/images/Zhopped.com_krjkv_krjkv.jpg",
+      "IEdit/images/Zhopped.com_krjkv_m7lVK.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1744",
+    "image": [
+      "IEdit/images/Zhopped.com_7sPnv_7sPnv.jpg",
+      "IEdit/images/Zhopped.com_7sPnv_gd0BT.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1746",
+    "image": [
+      "IEdit/images/Zhopped.com_3jKFH_3jKFH.jpg",
+      "IEdit/images/Zhopped.com_3jKFH_6cWCs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1756",
+    "image": [
+      "IEdit/images/Zhopped.com_6jb7K_6jb7K.jpg",
+      "IEdit/images/Zhopped.com_6jb7K_gsGbK.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1757",
+    "image": [
+      "IEdit/images/Zhopped.com_mmTPd_mmTPd.jpg",
+      "IEdit/images/Zhopped.com_mmTPd_7NSTm.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1758",
+    "image": [
+      "IEdit/images/Zhopped.com_5DD0Z_5DD0Z.jpg",
+      "IEdit/images/Zhopped.com_5DD0Z_hM3W9.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1780",
+    "image": [
+      "IEdit/images/Zhopped.com_bPrgq_bPrgq.jpg",
+      "IEdit/images/Zhopped.com_bPrgq_98Rt8.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1785",
+    "image": [
+      "IEdit/images/Zhopped.com_9sh14_9sh14.jpg",
+      "IEdit/images/Zhopped.com_9sh14_bTgCS.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1802",
+    "image": [
+      "IEdit/images/Zhopped.com_7dbKq_7dbKq.jpg",
+      "IEdit/images/Zhopped.com_7dbKq_53Pg6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1814",
+    "image": [
+      "IEdit/images/Zhopped.com_bjQMQ_bjQMQ.jpg",
+      "IEdit/images/Zhopped.com_bjQMQ_3PfJW.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1817",
+    "image": [
+      "IEdit/images/Zhopped.com_cdjkx_cdjkx.jpg",
+      "IEdit/images/Zhopped.com_cdjkx_9yJxf.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1839",
+    "image": [
+      "IEdit/images/Zhopped.com_9KyMF_9KyMF.jpg",
+      "IEdit/images/Zhopped.com_9KyMF_dRLxQ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1843",
+    "image": [
+      "IEdit/images/Zhopped.com_kgs66_kgs66.jpg",
+      "IEdit/images/Zhopped.com_kgs66_nbNC1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1858",
+    "image": [
+      "IEdit/images/Zhopped.com_ZmrNH_ZmrNH.jpg",
+      "IEdit/images/Zhopped.com_ZmrNH_gcr4j.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1877",
+    "image": [
+      "IEdit/images/Zhopped.com_4sWh3_4sWh3.jpg",
+      "IEdit/images/Zhopped.com_4sWh3_rQg0q.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1887",
+    "image": [
+      "IEdit/images/Zhopped.com_hR75V_hR75V.jpg",
+      "IEdit/images/Zhopped.com_hR75V_vvtg4.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1889",
+    "image": [
+      "IEdit/images/Zhopped.com_vB9qy_vB9qy.jpg",
+      "IEdit/images/Zhopped.com_vB9qy_7YCcC.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1909",
+    "image": [
+      "IEdit/images/Zhopped.com_3pXnz_3pXnz.jpg",
+      "IEdit/images/Zhopped.com_3pXnz_bZ7BY.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_1948",
+    "image": [
+      "IEdit/images/Zhopped.com_jT9KX_jT9KX.jpg",
+      "IEdit/images/Zhopped.com_jT9KX_gXzgc.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_199",
+    "image": [
+      "IEdit/images/Zhopped.com_5RdMs_5RdMs.jpg",
+      "IEdit/images/Zhopped.com_5RdMs_wNKzK.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2026",
+    "image": [
+      "IEdit/images/Zhopped.com_8f0WZ_8f0WZ.jpg",
+      "IEdit/images/Zhopped.com_8f0WZ_cytKy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2027",
+    "image": [
+      "IEdit/images/Zhopped.com_bZdw7_bZdw7.jpg",
+      "IEdit/images/Zhopped.com_bZdw7_rKNF3.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2031",
+    "image": [
+      "IEdit/images/Zhopped.com_lh3Xk_lh3Xk.jpg",
+      "IEdit/images/Zhopped.com_lh3Xk_hCs93.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2037",
+    "image": [
+      "IEdit/images/Zhopped.com_dS4Nv_dS4Nv.jpg",
+      "IEdit/images/Zhopped.com_dS4Nv_t7R3m.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2038",
+    "image": [
+      "IEdit/images/Zhopped.com_wTpLd_wTpLd.jpg",
+      "IEdit/images/Zhopped.com_wTpLd_vGpWQ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2083",
+    "image": [
+      "IEdit/images/Zhopped.com_4YqRG_4YqRG.jpg",
+      "IEdit/images/Zhopped.com_4YqRG_6RX3f.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2086",
+    "image": [
+      "IEdit/images/Zhopped.com_sTsbB_sTsbB.jpg",
+      "IEdit/images/Zhopped.com_sTsbB_7djDz.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2087",
+    "image": [
+      "IEdit/images/Zhopped.com_7CQjr_7CQjr.jpg",
+      "IEdit/images/Zhopped.com_7CQjr_gCBHj.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2088",
+    "image": [
+      "IEdit/images/Zhopped.com_vl4Zt_vl4Zt.jpg",
+      "IEdit/images/Zhopped.com_vl4Zt_lQt7z.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2092",
+    "image": [
+      "IEdit/images/Zhopped.com_mWd4w_mWd4w.jpg",
+      "IEdit/images/Zhopped.com_mWd4w_lfZth.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2094",
+    "image": [
+      "IEdit/images/Zhopped.com_wlD3w_wlD3w.jpg",
+      "IEdit/images/Zhopped.com_wlD3w_qvDMV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2097",
+    "image": [
+      "IEdit/images/Zhopped.com_40bTh_40bTh.jpg",
+      "IEdit/images/Zhopped.com_40bTh_vdKxr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2112",
+    "image": [
+      "IEdit/images/Zhopped.com_qcYkg_qcYkg.jpg",
+      "IEdit/images/Zhopped.com_qcYkg_pfyGl.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2141",
+    "image": [
+      "IEdit/images/Zhopped.com_cdjkx_cdjkx.jpg",
+      "IEdit/images/Zhopped.com_cdjkx_tcD72.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2162",
+    "image": [
+      "IEdit/images/Zhopped.com_b6Nl7_b6Nl7.jpg",
+      "IEdit/images/Zhopped.com_b6Nl7_hGz6Z.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_217",
+    "image": [
+      "IEdit/images/Zhopped.com_ggFVB_ggFVB.jpg",
+      "IEdit/images/Zhopped.com_ggFVB_pj3Dx.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2173",
+    "image": [
+      "IEdit/images/Zhopped.com_9dDxN_9dDxN.jpg",
+      "IEdit/images/Zhopped.com_9dDxN_q3NRb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2208",
+    "image": [
+      "IEdit/images/Zhopped.com_j9Tkh_j9Tkh.jpg",
+      "IEdit/images/Zhopped.com_j9Tkh_lzSY6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_223",
+    "image": [
+      "IEdit/images/Zhopped.com_8RkJ3_8RkJ3.jpg",
+      "IEdit/images/Zhopped.com_8RkJ3_bvWvk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2231",
+    "image": [
+      "IEdit/images/Zhopped.com_smlWP_smlWP.jpg",
+      "IEdit/images/Zhopped.com_smlWP_psZ03.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2232",
+    "image": [
+      "IEdit/images/Zhopped.com_4YpSt_4YpSt.jpg",
+      "IEdit/images/Zhopped.com_4YpSt_5HclW.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_224",
+    "image": [
+      "IEdit/images/Zhopped.com_n7qbz_n7qbz.jpg",
+      "IEdit/images/Zhopped.com_n7qbz_wmfwS.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_225",
+    "image": [
+      "IEdit/images/Zhopped.com_j6r9h_j6r9h.jpg",
+      "IEdit/images/Zhopped.com_j6r9h_rRCmG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2252",
+    "image": [
+      "IEdit/images/Zhopped.com_vyJBX_vyJBX.jpg",
+      "IEdit/images/Zhopped.com_vyJBX_fJXYs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2261",
+    "image": [
+      "IEdit/images/Zhopped.com_7BGfJ_7BGfJ.jpg",
+      "IEdit/images/Zhopped.com_7BGfJ_32qJJ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2299",
+    "image": [
+      "IEdit/images/Zhopped.com_7pmcv_7pmcv.jpg",
+      "IEdit/images/Zhopped.com_7pmcv_q9jPL.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2310",
+    "image": [
+      "IEdit/images/Zhopped.com_pKyFN_pKyFN.jpg",
+      "IEdit/images/Zhopped.com_pKyFN_gszMm.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2332",
+    "image": [
+      "IEdit/images/Zhopped.com_j29Zd_j29Zd.jpg",
+      "IEdit/images/Zhopped.com_j29Zd_7PmYY.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2344",
+    "image": [
+      "IEdit/images/Zhopped.com_gzvpY_gzvpY.jpg",
+      "IEdit/images/Zhopped.com_gzvpY_dFRGf.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2345",
+    "image": [
+      "IEdit/images/Zhopped.com_7Qr6K_7Qr6K.jpg",
+      "IEdit/images/Zhopped.com_7Qr6K_hy203.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2384",
+    "image": [
+      "IEdit/images/Zhopped.com_3hmMR_3hmMR.jpg",
+      "IEdit/images/Zhopped.com_3hmMR_w0lRL.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2411",
+    "image": [
+      "IEdit/images/Zhopped.com_bjQMQ_bjQMQ.jpg",
+      "IEdit/images/Zhopped.com_bjQMQ_3PfJW.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2421",
+    "image": [
+      "IEdit/images/Zhopped.com_7S1PH_7S1PH.jpg",
+      "IEdit/images/Zhopped.com_7S1PH_kfDgd.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2431",
+    "image": [
+      "IEdit/images/Zhopped.com_t0kc2_t0kc2.jpg",
+      "IEdit/images/Zhopped.com_t0kc2_nCqRP.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2432",
+    "image": [
+      "IEdit/images/Zhopped.com_51C4N_51C4N.jpg",
+      "IEdit/images/Zhopped.com_51C4N_wLl3V.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2450",
+    "image": [
+      "IEdit/images/Zhopped.com_sx2kh_sx2kh.jpg",
+      "IEdit/images/Zhopped.com_sx2kh_vdcsF.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2474",
+    "image": [
+      "IEdit/images/Zhopped.com_gd07h_gd07h.jpg",
+      "IEdit/images/Zhopped.com_gd07h_9pBbL.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2522",
+    "image": [
+      "IEdit/images/Zhopped.com_kWw94_kWw94.jpg",
+      "IEdit/images/Zhopped.com_kWw94_8g8YV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2550",
+    "image": [
+      "IEdit/images/Zhopped.com_3hmMR_3hmMR.jpg",
+      "IEdit/images/Zhopped.com_3hmMR_w0lRL.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2567",
+    "image": [
+      "IEdit/images/Zhopped.com_dZfZF_dZfZF.jpg",
+      "IEdit/images/Zhopped.com_dZfZF_vd1Dx.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2579",
+    "image": [
+      "IEdit/images/Zhopped.com_kbb6d_kbb6d.jpg",
+      "IEdit/images/Zhopped.com_kbb6d_8wm88.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2583",
+    "image": [
+      "IEdit/images/Zhopped.com_5Cn1t_5Cn1t.jpg",
+      "IEdit/images/Zhopped.com_5Cn1t_ZXyB4.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2591",
+    "image": [
+      "IEdit/images/Zhopped.com_fYrJn_fYrJn.jpg",
+      "IEdit/images/Zhopped.com_fYrJn_mhDhY.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2592",
+    "image": [
+      "IEdit/images/Zhopped.com_5737n_5737n.jpg",
+      "IEdit/images/Zhopped.com_5737n_jH9rP.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2614",
+    "image": [
+      "IEdit/images/Zhopped.com_hR75V_hR75V.jpg",
+      "IEdit/images/Zhopped.com_hR75V_dWW88.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2645",
+    "image": [
+      "IEdit/images/Zhopped.com_kWw94_kWw94.jpg",
+      "IEdit/images/Zhopped.com_kWw94_8g8YV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2649",
+    "image": [
+      "IEdit/images/Zhopped.com_nMgqq_nMgqq.jpg",
+      "IEdit/images/Zhopped.com_nMgqq_rW4xG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2663",
+    "image": [
+      "IEdit/images/Zhopped.com_5737n_5737n.jpg",
+      "IEdit/images/Zhopped.com_5737n_sWx19.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2669",
+    "image": [
+      "IEdit/images/Zhopped.com_bR0vB_bR0vB.jpg",
+      "IEdit/images/Zhopped.com_bR0vB_m5m3X.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2682",
+    "image": [
+      "IEdit/images/Zhopped.com_dVMz1_dVMz1.jpg",
+      "IEdit/images/Zhopped.com_dVMz1_5Gp2F.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2698",
+    "image": [
+      "IEdit/images/Zhopped.com_5Kk7S_5Kk7S.jpg",
+      "IEdit/images/Zhopped.com_5Kk7S_9QmkV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2703",
+    "image": [
+      "IEdit/images/Zhopped.com_6yqg9_6yqg9.jpg",
+      "IEdit/images/Zhopped.com_6yqg9_jFHF1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2706",
+    "image": [
+      "IEdit/images/Zhopped.com_cFGYR_cFGYR.jpg",
+      "IEdit/images/Zhopped.com_cFGYR_8xvbG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2722",
+    "image": [
+      "IEdit/images/Zhopped.com_lh3Xk_lh3Xk.jpg",
+      "IEdit/images/Zhopped.com_lh3Xk_3hvZB.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2731",
+    "image": [
+      "IEdit/images/Zhopped.com_wlD3w_wlD3w.jpg",
+      "IEdit/images/Zhopped.com_wlD3w_qvDMV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2733",
+    "image": [
+      "IEdit/images/Zhopped.com_vNmxP_vNmxP.jpg",
+      "IEdit/images/Zhopped.com_vNmxP_cvsJn.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2741",
+    "image": [
+      "IEdit/images/Zhopped.com_k6p2z_k6p2z.jpg",
+      "IEdit/images/Zhopped.com_k6p2z_lxTzV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2766",
+    "image": [
+      "IEdit/images/Zhopped.com_pLhyH_pLhyH.jpg",
+      "IEdit/images/Zhopped.com_pLhyH_9qkBf.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2771",
+    "image": [
+      "IEdit/images/Zhopped.com_nK0j9_nK0j9.jpg",
+      "IEdit/images/Zhopped.com_nK0j9_pcZD7.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2779",
+    "image": [
+      "IEdit/images/Zhopped.com_gd07h_gd07h.jpg",
+      "IEdit/images/Zhopped.com_gd07h_6L1ps.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2788",
+    "image": [
+      "IEdit/images/Zhopped.com_khPtl_khPtl.jpg",
+      "IEdit/images/Zhopped.com_khPtl_mtbXG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_281",
+    "image": [
+      "IEdit/images/Zhopped.com_gt0X1_gt0X1.jpg",
+      "IEdit/images/Zhopped.com_gt0X1_ldDVV.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2818",
+    "image": [
+      "IEdit/images/Zhopped.com_mn77X_mn77X.jpg",
+      "IEdit/images/Zhopped.com_mn77X_9JKXN.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2820",
+    "image": [
+      "IEdit/images/Zhopped.com_bJ7Dn_bJ7Dn.jpg",
+      "IEdit/images/Zhopped.com_bJ7Dn_6mX3P.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2833",
+    "image": [
+      "IEdit/images/Zhopped.com_fYrJn_fYrJn.jpg",
+      "IEdit/images/Zhopped.com_fYrJn_mhDhY.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2837",
+    "image": [
+      "IEdit/images/Zhopped.com_cpg0v_cpg0v.jpg",
+      "IEdit/images/Zhopped.com_cpg0v_ZcSwZ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2847",
+    "image": [
+      "IEdit/images/Zhopped.com_vyJBX_vyJBX.jpg",
+      "IEdit/images/Zhopped.com_vyJBX_ftlP0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2873",
+    "image": [
+      "IEdit/images/Zhopped.com_61n69_61n69.jpg",
+      "IEdit/images/Zhopped.com_61n69_gb1Kh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2884",
+    "image": [
+      "IEdit/images/Zhopped.com_q2DNs_q2DNs.jpg",
+      "IEdit/images/Zhopped.com_q2DNs_jTMf6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2898",
+    "image": [
+      "IEdit/images/Zhopped.com_vj9Kf_vj9Kf.jpg",
+      "IEdit/images/Zhopped.com_vj9Kf_3xhb1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_290",
+    "image": [
+      "IEdit/images/Zhopped.com_gt0X1_gt0X1.jpg",
+      "IEdit/images/Zhopped.com_gt0X1_d41jb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2900",
+    "image": [
+      "IEdit/images/Zhopped.com_7CQjr_7CQjr.jpg",
+      "IEdit/images/Zhopped.com_7CQjr_gn1wQ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2935",
+    "image": [
+      "IEdit/images/Zhopped.com_42HQG_42HQG.jpg",
+      "IEdit/images/Zhopped.com_42HQG_j5PZl.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_295",
+    "image": [
+      "IEdit/images/Zhopped.com_40bTh_40bTh.jpg",
+      "IEdit/images/Zhopped.com_40bTh_vdKxr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2966",
+    "image": [
+      "IEdit/images/Zhopped.com_9dDxN_9dDxN.jpg",
+      "IEdit/images/Zhopped.com_9dDxN_q3NRb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2973",
+    "image": [
+      "IEdit/images/Zhopped.com_51pKg_51pKg.jpg",
+      "IEdit/images/Zhopped.com_51pKg_9BNQp.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_2997",
+    "image": [
+      "IEdit/images/Zhopped.com_968HD_968HD.jpg",
+      "IEdit/images/Zhopped.com_968HD_339CC.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3014",
+    "image": [
+      "IEdit/images/Zhopped.com_wBdHB_wBdHB.jpg",
+      "IEdit/images/Zhopped.com_wBdHB_mlS9f.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3028",
+    "image": [
+      "IEdit/images/Zhopped.com_jBN3n_jBN3n.jpg",
+      "IEdit/images/Zhopped.com_jBN3n_x0XJ0.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3042",
+    "image": [
+      "IEdit/images/Zhopped.com_9fyNc_9fyNc.jpg",
+      "IEdit/images/Zhopped.com_9fyNc_kZrHK.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3077",
+    "image": [
+      "IEdit/images/Zhopped.com_wTpLd_wTpLd.jpg",
+      "IEdit/images/Zhopped.com_wTpLd_vGpWQ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3084",
+    "image": [
+      "IEdit/images/Zhopped.com_bJ7Dn_bJ7Dn.jpg",
+      "IEdit/images/Zhopped.com_bJ7Dn_cTYTF.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3094",
+    "image": [
+      "IEdit/images/Zhopped.com_sdWJ2_sdWJ2.jpg",
+      "IEdit/images/Zhopped.com_sdWJ2_pkKLf.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3104",
+    "image": [
+      "IEdit/images/Zhopped.com_cH9gf_cH9gf.jpg",
+      "IEdit/images/Zhopped.com_cH9gf_mrktD.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3120",
+    "image": [
+      "IEdit/images/Zhopped.com_5VtBX_5VtBX.jpg",
+      "IEdit/images/Zhopped.com_5VtBX_9LWFv.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3138",
+    "image": [
+      "IEdit/images/Zhopped.com_hfPrC_hfPrC.jpg",
+      "IEdit/images/Zhopped.com_hfPrC_8pXz8.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3148",
+    "image": [
+      "IEdit/images/Zhopped.com_j9Tkh_j9Tkh.jpg",
+      "IEdit/images/Zhopped.com_j9Tkh_hWh9P.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3156",
+    "image": [
+      "IEdit/images/Zhopped.com_rWfTb_rWfTb.jpg",
+      "IEdit/images/Zhopped.com_rWfTb_x2bGG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3196",
+    "image": [
+      "IEdit/images/Zhopped.com_dL8Fj_dL8Fj.jpg",
+      "IEdit/images/Zhopped.com_dL8Fj_t27Kh.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3242",
+    "image": [
+      "IEdit/images/Zhopped.com_wDCfd_wDCfd.jpg",
+      "IEdit/images/Zhopped.com_wDCfd_3WtCb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3288",
+    "image": [
+      "IEdit/images/Zhopped.com_dZFlh_dZFlh.jpg",
+      "IEdit/images/Zhopped.com_dZFlh_jh7cy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3295",
+    "image": [
+      "IEdit/images/Zhopped.com_khPtl_khPtl.jpg",
+      "IEdit/images/Zhopped.com_khPtl_mtbXG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3313",
+    "image": [
+      "IEdit/images/Zhopped.com_9YkCG_9YkCG.jpg",
+      "IEdit/images/Zhopped.com_9YkCG_7hKQn.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3360",
+    "image": [
+      "IEdit/images/Zhopped.com_jz20V_jz20V.jpg",
+      "IEdit/images/Zhopped.com_jz20V_7Drjb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3369",
+    "image": [
+      "IEdit/images/Zhopped.com_61n69_61n69.jpg",
+      "IEdit/images/Zhopped.com_61n69_9RQ8J.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3370",
+    "image": [
+      "IEdit/images/Zhopped.com_fNfLw_fNfLw.jpg",
+      "IEdit/images/Zhopped.com_fNfLw_4C5Vk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3379",
+    "image": [
+      "IEdit/images/Zhopped.com_kr1zq_kr1zq.jpg",
+      "IEdit/images/Zhopped.com_kr1zq_7MDpg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3382",
+    "image": [
+      "IEdit/images/Zhopped.com_lGMrj_lGMrj.jpg",
+      "IEdit/images/Zhopped.com_lGMrj_sv9lR.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3387",
+    "image": [
+      "IEdit/images/Zhopped.com_Zx1MC_Zx1MC.jpg",
+      "IEdit/images/Zhopped.com_Zx1MC_6SSMg.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3394",
+    "image": [
+      "IEdit/images/Zhopped.com_m9SlJ_m9SlJ.jpg",
+      "IEdit/images/Zhopped.com_m9SlJ_9vvZy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3401",
+    "image": [
+      "IEdit/images/Zhopped.com_4YpSt_4YpSt.jpg",
+      "IEdit/images/Zhopped.com_4YpSt_5HclW.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_3413",
+    "image": [
+      "IEdit/images/Zhopped.com_xdXxv_xdXxv.jpg",
+      "IEdit/images/Zhopped.com_xdXxv_sQpHD.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_368",
+    "image": [
+      "IEdit/images/Zhopped.com_8xVRV_8xVRV.jpg",
+      "IEdit/images/Zhopped.com_8xVRV_lGkNT.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_379",
+    "image": [
+      "IEdit/images/Zhopped.com_krjkv_krjkv.jpg",
+      "IEdit/images/Zhopped.com_krjkv_c7zwS.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_385",
+    "image": [
+      "IEdit/images/Zhopped.com_l0pMt_l0pMt.jpg",
+      "IEdit/images/Zhopped.com_l0pMt_flT7c.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_443",
+    "image": [
+      "IEdit/images/Zhopped.com_vSrc9_vSrc9.jpg",
+      "IEdit/images/Zhopped.com_vSrc9_d5TfQ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_448",
+    "image": [
+      "IEdit/images/Zhopped.com_9fyNc_9fyNc.jpg",
+      "IEdit/images/Zhopped.com_9fyNc_kZrHK.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_455",
+    "image": [
+      "IEdit/images/Zhopped.com_q8gGZ_q8gGZ.jpg",
+      "IEdit/images/Zhopped.com_q8gGZ_7TFY2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_474",
+    "image": [
+      "IEdit/images/Zhopped.com_4gK90_4gK90.jpg",
+      "IEdit/images/Zhopped.com_4gK90_gqhF6.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_513",
+    "image": [
+      "IEdit/images/Zhopped.com_kf7br_kf7br.jpg",
+      "IEdit/images/Zhopped.com_kf7br_qR3vD.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_522",
+    "image": [
+      "IEdit/images/Zhopped.com_7BGfJ_7BGfJ.jpg",
+      "IEdit/images/Zhopped.com_7BGfJ_gSbmb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_523",
+    "image": [
+      "IEdit/images/Zhopped.com_wBdHB_wBdHB.jpg",
+      "IEdit/images/Zhopped.com_wBdHB_mlS9f.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_536",
+    "image": [
+      "IEdit/images/Zhopped.com_jXgH5_jXgH5.jpg",
+      "IEdit/images/Zhopped.com_jXgH5_64VHw.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_555",
+    "image": [
+      "IEdit/images/Zhopped.com_cfl0w_cfl0w.jpg",
+      "IEdit/images/Zhopped.com_cfl0w_9l92L.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_563",
+    "image": [
+      "IEdit/images/Zhopped.com_b6Nl7_b6Nl7.jpg",
+      "IEdit/images/Zhopped.com_b6Nl7_wB7Nr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_578",
+    "image": [
+      "IEdit/images/Zhopped.com_lN5zL_lN5zL.jpg",
+      "IEdit/images/Zhopped.com_lN5zL_3NwQ2.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_600",
+    "image": [
+      "IEdit/images/Zhopped.com_dLYtZ_dLYtZ.jpg",
+      "IEdit/images/Zhopped.com_dLYtZ_bP2Cb.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_601",
+    "image": [
+      "IEdit/images/Zhopped.com_62D4R_62D4R.jpg",
+      "IEdit/images/Zhopped.com_62D4R_dMPhd.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_609",
+    "image": [
+      "IEdit/images/Zhopped.com_bpQGB_bpQGB.jpg",
+      "IEdit/images/Zhopped.com_bpQGB_tV3yd.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_615",
+    "image": [
+      "IEdit/images/Zhopped.com_cKFJd_cKFJd.jpg",
+      "IEdit/images/Zhopped.com_cKFJd_df1Bk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_616",
+    "image": [
+      "IEdit/images/Zhopped.com_9gbM9_9gbM9.jpg",
+      "IEdit/images/Zhopped.com_9gbM9_bWNyr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_617",
+    "image": [
+      "IEdit/images/Zhopped.com_vNmxP_vNmxP.jpg",
+      "IEdit/images/Zhopped.com_vNmxP_cvsJn.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_645",
+    "image": [
+      "IEdit/images/Zhopped.com_khPtl_khPtl.jpg",
+      "IEdit/images/Zhopped.com_khPtl_mtbXG.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Describe the editing process to convert the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_665",
+    "image": [
+      "IEdit/images/Zhopped.com_lJr5d_lJr5d.jpg",
+      "IEdit/images/Zhopped.com_lJr5d_j3RgX.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_674",
+    "image": [
+      "IEdit/images/Zhopped.com_ZD66L_ZD66L.jpg",
+      "IEdit/images/Zhopped.com_ZD66L_x2nwB.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please provide instructions for editing the source image to match the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_678",
+    "image": [
+      "IEdit/images/Zhopped.com_7pmcv_7pmcv.jpg",
+      "IEdit/images/Zhopped.com_7pmcv_jQ8dZ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_680",
+    "image": [
+      "IEdit/images/Zhopped.com_5GW6r_5GW6r.jpg",
+      "IEdit/images/Zhopped.com_5GW6r_jx8wS.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_695",
+    "image": [
+      "IEdit/images/Zhopped.com_vHgdt_vHgdt.jpg",
+      "IEdit/images/Zhopped.com_vHgdt_6mwTZ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_711",
+    "image": [
+      "IEdit/images/Zhopped.com_j9Tkh_j9Tkh.jpg",
+      "IEdit/images/Zhopped.com_j9Tkh_6vw98.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_714",
+    "image": [
+      "IEdit/images/Zhopped.com_7BGfJ_7BGfJ.jpg",
+      "IEdit/images/Zhopped.com_7BGfJ_v1LSj.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_717",
+    "image": [
+      "IEdit/images/Zhopped.com_51pKg_51pKg.jpg",
+      "IEdit/images/Zhopped.com_51pKg_9BNQp.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_742",
+    "image": [
+      "IEdit/images/Zhopped.com_3jDKK_3jDKK.jpg",
+      "IEdit/images/Zhopped.com_3jDKK_wsGzs.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_744",
+    "image": [
+      "IEdit/images/Zhopped.com_j6wzF_j6wzF.jpg",
+      "IEdit/images/Zhopped.com_j6wzF_sNXTQ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give a editing Request to describe the transformation from the source image to the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_757",
+    "image": [
+      "IEdit/images/Zhopped.com_kktBS_kktBS.jpg",
+      "IEdit/images/Zhopped.com_kktBS_l5qFr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_789",
+    "image": [
+      "IEdit/images/Zhopped.com_3jDKK_3jDKK.jpg",
+      "IEdit/images/Zhopped.com_3jDKK_rnMWy.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Can you describe the editing process to transform the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_797",
+    "image": [
+      "IEdit/images/Zhopped.com_dYzgs_dYzgs.jpg",
+      "IEdit/images/Zhopped.com_dYzgs_wXrg1.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_799",
+    "image": [
+      "IEdit/images/Zhopped.com_kktBS_kktBS.jpg",
+      "IEdit/images/Zhopped.com_kktBS_l5qFr.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_815",
+    "image": [
+      "IEdit/images/Zhopped.com_49fsc_49fsc.jpg",
+      "IEdit/images/Zhopped.com_49fsc_g4cNR.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_821",
+    "image": [
+      "IEdit/images/Zhopped.com_nM9wg_nM9wg.jpg",
+      "IEdit/images/Zhopped.com_nM9wg_qr6GX.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_846",
+    "image": [
+      "IEdit/images/Zhopped.com_6jnXR_6jnXR.jpg",
+      "IEdit/images/Zhopped.com_6jnXR_w3TXJ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_864",
+    "image": [
+      "IEdit/images/Zhopped.com_qcRVJ_qcRVJ.jpg",
+      "IEdit/images/Zhopped.com_qcRVJ_7dj90.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the correct image edit instruction that can transfrom the source image to target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_908",
+    "image": [
+      "IEdit/images/Zhopped.com_fR6qm_fR6qm.jpg",
+      "IEdit/images/Zhopped.com_fR6qm_wZ4nP.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_917",
+    "image": [
+      "IEdit/images/Zhopped.com_9S7TN_9S7TN.jpg",
+      "IEdit/images/Zhopped.com_9S7TN_4cVsk.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing procedures should be implemented to transition the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_938",
+    "image": [
+      "IEdit/images/Zhopped.com_nK0j9_nK0j9.jpg",
+      "IEdit/images/Zhopped.com_nK0j9_pcZD7.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How can the source image be edited to resemble the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_955",
+    "image": [
+      "IEdit/images/Zhopped.com_8VSjp_8VSjp.jpg",
+      "IEdit/images/Zhopped.com_8VSjp_xgc1N.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_971",
+    "image": [
+      "IEdit/images/Zhopped.com_qcRVJ_qcRVJ.jpg",
+      "IEdit/images/Zhopped.com_qcRVJ_7dj90.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What editing actions would you suggest to modify the source image into the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_973",
+    "image": [
+      "IEdit/images/Zhopped.com_vSrc9_vSrc9.jpg",
+      "IEdit/images/Zhopped.com_vSrc9_d5TfQ.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_983",
+    "image": [
+      "IEdit/images/Zhopped.com_57lm4_57lm4.jpg",
+      "IEdit/images/Zhopped.com_57lm4_2VPkB.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Please give directions for the necessary edits to morph the source image into the target image. Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  },
+  {
+    "id": "Zhopped_991",
+    "image": [
+      "IEdit/images/Zhopped.com_wsfWd_wsfWd.jpg",
+      "IEdit/images/Zhopped.com_wsfWd_fTHNj.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What transformations must be applied to the source image to achieve the target image? Source Image:<image> Target Image:<image>Instruction:"
+      }
+    ]
+  }
+]
