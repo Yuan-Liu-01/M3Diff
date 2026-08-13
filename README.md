@@ -1,9 +1,9 @@
 # M³Diff: MultiModal Large Language Model Enhanced by Multi-Scale Differential Perception
 
 [![PDF](https://img.shields.io/badge/PDF-arXiv%3A2503.11093-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2503.11093)
-[![Model](https://img.shields.io/badge/Model-M3Diff-FFD21E?labelColor=FFF3B0&logo=huggingface&logoColor=black)](https://huggingface.co/IVC-liuyuan/M3Diff)
-[![Training Data](https://img.shields.io/badge/Training_Data-training__m3diff-FFD21E?labelColor=FFF3B0&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/training_m3diff)
-[![OmniDiff](https://img.shields.io/badge/Benchmark-OmniDiff-FFD21E?labelColor=FFF3B0&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/OmniDiff)
+[![Model](https://img.shields.io/badge/Model-M3Diff-FFD21E?labelColor=4C6EF5&logo=huggingface&logoColor=white)](https://huggingface.co/IVC-liuyuan/M3Diff)
+[![Training Data](https://img.shields.io/badge/Training_Data-training__m3diff-FFD21E?labelColor=4C6EF5&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/IVC-liuyuan/training_m3diff)
+[![OmniDiff](https://img.shields.io/badge/Benchmark-OmniDiff-FFD21E?labelColor=4C6EF5&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/IVC-liuyuan/OmniDiff)
 
 Official implementation of **M³Diff**, introduced in
 **[OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_OmniDiff_A_Comprehensive_Benchmark_for_Fine-grained_Image_Difference_Captioning_ICCV_2025_paper.html)**
@@ -65,15 +65,15 @@ cd M3Diff
 
 conda create -n m3diff python=3.10 -y
 conda activate m3diff
-python -m pip install --upgrade pip
-python -m pip install -e ".[train,eval]"
+pip install --upgrade pip
+pip install -e ".[train,eval]"
 ```
 
 The provided training launcher selects FlashAttention 2 and therefore requires
 `flash-attn`. Install it after PyTorch:
 
 ```bash
-python -m pip install flash-attn --no-build-isolation
+pip install flash-attn --no-build-isolation
 ```
 
 ## Model preparation
@@ -106,8 +106,7 @@ hf download IVC-liuyuan/training_m3diff training_m3diff.json \
 ```
 
 The downloaded `data/training/training_m3diff.json` stores image paths
-relative to one dataset root and does not contain image files. Evaluation
-prompts and COCO-format references are included under `data/evaluation/`.
+relative to one dataset root and does not contain image files.
 
 Create a separate image root:
 
@@ -208,6 +207,9 @@ python merge_lora_weights.py \
 ```
 
 ## Evaluation
+
+Evaluation prompts and COCO-format references are included under
+`data/evaluation/`.
 
 Each launcher shards a prompt file across `N` visible GPUs and merges the
 generated JSONL files. For example, evaluate OmniDiff-Real on eight GPUs with:
