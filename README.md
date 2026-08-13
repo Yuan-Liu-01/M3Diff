@@ -1,9 +1,9 @@
-# M³Diff: Fine-grained Image Difference Captioning
+# M³Diff: MultiModal Large Language Model Enhanced by Multi-Scale Differential Perception
 
 [![PDF](https://img.shields.io/badge/PDF-arXiv%3A2503.11093-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2503.11093)
-[![Model](https://img.shields.io/badge/Model-M3Diff-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/IVC-liuyuan/M3Diff)
-[![Training Data](https://img.shields.io/badge/Training_Data-training__m3diff-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/training_m3diff)
-[![OmniDiff](https://img.shields.io/badge/Dataset-OmniDiff-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/OmniDiff)
+[![Model](https://img.shields.io/badge/Model-M3Diff-FFD21E?labelColor=FFF3B0&logo=huggingface&logoColor=black)](https://huggingface.co/IVC-liuyuan/M3Diff)
+[![Training Data](https://img.shields.io/badge/Training_Data-training__m3diff-FFD21E?labelColor=FFF3B0&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/training_m3diff)
+[![OmniDiff](https://img.shields.io/badge/Benchmark-OmniDiff-FFD21E?labelColor=FFF3B0&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/OmniDiff)
 
 Official implementation of **M³Diff**, introduced in
 **[OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_OmniDiff_A_Comprehensive_Benchmark_for_Fine-grained_Image_Difference_Captioning_ICCV_2025_paper.html)**
@@ -91,15 +91,6 @@ hf download google/siglip-so400m-patch14-384 \
   --local-dir models/siglip-so400m-patch14-384
 ```
 
-Source pages:
-
-- [LLaVA-OneVision-Qwen2-7B-OV](https://huggingface.co/lmms-lab/llava-onevision-qwen2-7b-ov)
-- [SigLIP SO400M patch14-384](https://huggingface.co/google/siglip-so400m-patch14-384)
-
-The model IDs may also be passed directly to the training script, in which
-case Hugging Face downloads and caches the files automatically. Local paths
-are recommended for reproducible multi-GPU runs.
-
 ## Data preparation
 
 The 896K mixed instruction-tuning records described in the paper are hosted
@@ -115,8 +106,7 @@ hf download IVC-liuyuan/training_m3diff training_m3diff.json \
 ```
 
 The downloaded `data/training/training_m3diff.json` stores image paths
-relative to one dataset root and does not contain image files. It is ignored
-by Git and should not be committed to this source repository. Evaluation
+relative to one dataset root and does not contain image files. Evaluation
 prompts and COCO-format references are included under `data/evaluation/`.
 
 Create a separate image root:
@@ -135,10 +125,6 @@ hf download IVC-liuyuan/OmniDiff \
   --repo-type dataset \
   --local-dir datasets/OmniDiff
 ```
-
-The Hugging Face repository already provides the prepared directory structure,
-so no extraction step is required. After downloading, verify that
-`datasets/OmniDiff/Real/` and `datasets/OmniDiff/Render/` are available.
 
 ### Source datasets
 
@@ -193,11 +179,6 @@ python scripts/data/check_image_paths.py \
   --annotation data/training/training_m3diff.json \
   --image-root datasets
 ```
-
-The Apache-2.0 license in this repository covers the source code only. It does
-not relicense third-party datasets, downloaded images, base checkpoints, or
-other model artifacts. Review and follow every source's terms before use or
-redistribution.
 
 ## Training
 
