@@ -1,5 +1,10 @@
 # M³Diff: Fine-grained Image Difference Captioning
 
+[![PDF](https://img.shields.io/badge/PDF-arXiv%3A2503.11093-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2503.11093)
+[![Model](https://img.shields.io/badge/Model-M3Diff-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/IVC-liuyuan/M3Diff)
+[![Training Data](https://img.shields.io/badge/Training_Data-training__m3diff-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/training_m3diff)
+[![OmniDiff](https://img.shields.io/badge/Dataset-OmniDiff-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/IVC-liuyuan/OmniDiff)
+
 Official implementation of **M³Diff**, introduced in
 **[OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_OmniDiff_A_Comprehensive_Benchmark_for_Fine-grained_Image_Difference_Captioning_ICCV_2025_paper.html)**
 (ICCV 2025).
@@ -47,9 +52,6 @@ are hosted separately and are not stored in this source repository.
 └── metrics.py
 ```
 
-The distribution is named `m3diff`, while the Python package remains `llava`
-for compatibility with LLaVA-OneVision checkpoints and configuration files.
-
 ## Installation
 
 The reference environment targets **Linux (Ubuntu 18.04), Python 3.10, CUDA
@@ -74,10 +76,6 @@ The provided training launcher selects FlashAttention 2 and therefore requires
 python -m pip install flash-attn --no-build-isolation
 ```
 
-Evaluation can run without FlashAttention by passing `--no-flash-attention`
-to the underlying Python launcher. `requirements.txt` is a convenience entry
-point for the same editable installation.
-
 ## Model preparation
 
 Download both the LLaVA-OneVision base checkpoint and the standalone SigLIP
@@ -101,23 +99,6 @@ Source pages:
 The model IDs may also be passed directly to the training script, in which
 case Hugging Face downloads and caches the files automatically. Local paths
 are recommended for reproducible multi-GPU runs.
-
-### Trained M³Diff checkpoint
-
-The released, merged M³Diff checkpoint is available from
-[IVC-liuyuan/M3Diff](https://huggingface.co/IVC-liuyuan/M3Diff). Download it
-for evaluation or inference with:
-
-```bash
-mkdir -p checkpoints
-hf download IVC-liuyuan/M3Diff \
-  --local-dir checkpoints/M3Diff
-```
-
-This repository contains the complete model configuration, tokenizer, and
-four `safetensors` weight shards. It can be passed directly as
-`--model-path checkpoints/M3Diff`; `--model-base` and LoRA merging are not
-required for this released checkpoint.
 
 ## Data preparation
 
@@ -147,19 +128,17 @@ mkdir -p datasets
 ### OmniDiff
 
 Download the official [OmniDiff dataset](https://huggingface.co/datasets/IVC-liuyuan/OmniDiff)
-and extract the real and rendered subsets:
+directly into the expected dataset directory:
 
 ```bash
 hf download IVC-liuyuan/OmniDiff \
   --repo-type dataset \
   --local-dir datasets/OmniDiff
-
-unzip datasets/OmniDiff/Real.zip -d datasets/OmniDiff
-unzip datasets/OmniDiff/Render.zip -d datasets/OmniDiff
 ```
 
-After extraction, `datasets/OmniDiff/Real/` and
-`datasets/OmniDiff/Render/` should exist.
+The Hugging Face repository already provides the prepared directory structure,
+so no extraction step is required. After downloading, verify that
+`datasets/OmniDiff/Real/` and `datasets/OmniDiff/Render/` are available.
 
 ### Source datasets
 
@@ -237,22 +216,6 @@ bash scripts/training/M3Diff-lora-finetune.sh \
   --vision-tower models/siglip-so400m-patch14-384 \
   --gpu-ids 0,1,2,3,4,5,6,7
 ```
-
-The provided launcher uses the following settings:
-
-| Setting | Value |
-| --- | --- |
-| Vision layers | `[-11, -8, -5, -2]` (layers 17, 20, 23, 26) |
-| MDP layers | 2 |
-| LLM learning rate | `1e-5` |
-| Vision encoder learning rate | `2e-6` |
-| Scheduler | cosine with 3% linear warm-up |
-| Precision | BF16 / TF32 |
-| DeepSpeed | ZeRO-2 |
-
-The default launcher uses four samples per GPU and gradient accumulation of
-eight; with eight GPUs this gives a global batch size of 256. Adjust these
-values in the launcher if the number of GPUs changes.
 
 To merge the LoRA adapter with its base checkpoint:
 
