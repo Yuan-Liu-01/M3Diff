@@ -37,7 +37,7 @@ are hosted separately and are not stored in this source repository.
 ├── data/
 │   ├── training/                 # Downloaded instruction-tuning annotation
 │   └── evaluation/
-│       ├── prompt/               # Evaluation prompts and relative image paths
+│       ├── prompt/               # Evaluation prompts
 │       └── reference/            # COCO-format reference captions
 ├── llava/
 │   ├── model/multimodal_resampler/mdp.py
@@ -47,7 +47,7 @@ are hosted separately and are not stored in this source repository.
 │   ├── config/                   # DeepSpeed ZeRO configurations
 │   ├── training/
 │   └── evaluation/
-├── docs/GITHUB_RELEASE.md        # Maintainer release and upload checklist
+├── docs/GITHUB_RELEASE.md
 ├── merge_lora_weights.py
 └── metrics.py
 ```
